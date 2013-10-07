@@ -591,7 +591,6 @@ For the Paco development server, begin request uris with __(insert url here)__
     "modifyDate": 1372463062796,
     "fixedDuration": false,
     "publishedUsers": [
-
     ],
     "feedback": [
       {
@@ -690,7 +689,6 @@ For the Paco development server, begin request uris with __(insert url here)__
     "modifyDate": 1372463062796,
     "fixedDuration": false,
     "publishedUsers": [
-
     ],
     "feedback": [
       {
