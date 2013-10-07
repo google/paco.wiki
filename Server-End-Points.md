@@ -6,7 +6,7 @@ The Android, iOS, and GWT clients often need to make server requests to retrieve
 
 For the Paco production server, request uris begin with quantifiedself.appspot.com
 
-For the Paco development server, begin request uris with __(insert url here)__
+For the Paco development server, begin request uris with 127.0.0.1:8888
 
 
 # Server Endpoints
