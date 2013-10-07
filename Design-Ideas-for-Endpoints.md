@@ -1,4 +1,6 @@
-# Outline of the design of Paco.
+# DRAFT
+
+# Outline of a potential new api endpoint design fdor Paco.
 
 This is an outline of the new design, not currently on the develop branch yet.
 
