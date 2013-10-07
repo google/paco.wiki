@@ -793,7 +793,6 @@ For the Paco development server, begin request uris with __(insert url here)__
         "name": "q1",
         "conditional": false,
         "listChoices": [
-
         ],
         "likertSteps": 5,
         "mandatory": false,
