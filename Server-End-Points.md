@@ -23,20 +23,795 @@ For the Paco development server, begin request uris with __(insert url here)__
 
 **/experiments** : 
 
+<pre><code>
+[
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        57600000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 4,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4052,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed consent text",
+    "title": "AndroidTest - Fixed, ESM",
+    "deleted": false,
+    "version": 2,
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          57600000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 4,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4052,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "modifyDate": 1372463062796,
+    "fixedDuration": false,
+    "publishedUsers": [
 
-[{"title":"AndroidTest - Fixed, ESM","description":"Description","informedConsentForm":"Informed consent text","creator":"donti@google.com","fixedDuration":false,"id":4051,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false},"questionsChange":false,"modifyDate":1372463062796,"inputs":[{"id":4054,"questionType":"question","text":"question1","mandatory":false,"responseType":"open text","likertSteps":5,"name":"question1","conditional":false,"listChoices":[],"invisibleInput":false},{"id":4055,"questionType":"question","text":"","mandatory":false,"responseType":"location","likertSteps":5,"name":"question2","conditional":false,"listChoices":[],"invisibleInput":true}],"feedback":[{"id":4136,"feedbackType":"display","text":"Thanks for Participating!"}],"publishedUsers":[],"deleted":false,"webRecommended":false,"version":2},{"title":"AndroidTest - Ongoing, Daily","description":"Description","informedConsentForm":"Informed Consent Text","creator":"donti@google.com","fixedDuration":false,"id":4040,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4041,"scheduleType":0,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000,61200000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4041,"scheduleType":0,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000,61200000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false},"questionsChange":false,"modifyDate":1372462954815,"inputs":[{"id":4043,"questionType":"question","text":"question1","mandatory":false,"responseType":"likert","likertSteps":5,"name":"question1","conditional":false,"listChoices":[],"invisibleInput":false},{"id":4044,"questionType":"question","text":"question2","mandatory":false,"responseType":"list","likertSteps":5,"name":"question2","conditional":false,"listChoices":["choice1","choice2","choice3"],"invisibleInput":false}],"feedback":[{"id":4138,"feedbackType":"display","text":"Thanks for Participating!"}],"publishedUsers":[],"deleted":false,"webRecommended":false,"version":2},{"title":"AndroidTest - Ongoing, Monthly","description":"","informedConsentForm":"","creator":"donti@google.com","fixedDuration":false,"id":4069,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4070,"scheduleType":3,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[54000000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4070,"scheduleType":3,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[54000000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false},"questionsChange":false,"modifyDate":1372718396514,"inputs":[{"id":4072,"questionType":"question","text":"q1","mandatory":false,"responseType":"likert","likertSteps":5,"name":"q1","conditional":false,"listChoices":[],"invisibleInput":false}],"feedback":[{"id":4140,"feedbackType":"display","text":"Thanks for Participating!"}],"publishedUsers":[],"deleted":false,"webRecommended":false,"version":2},{"title":"AndroidTest - Ongoing, Triggered","description":"Description","informedConsentForm":"Informed Consent Text","creator":"donti@google.com","fixedDuration":false,"id":4046,"signalingMechanisms":[{"type":"trigger","type":"trigger","eventCode":0,"delay":5000,"id":4047}],"schedule":{"type":"signalSchedule","scheduleType":5,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false},"questionsChange":false,"modifyDate":1372463004463,"inputs":[{"id":4049,"questionType":"question","text":"question1","mandatory":false,"responseType":"likert","likertSteps":5,"name":"question1","conditional":false,"listChoices":[],"invisibleInput":false}],"feedback":[{"id":4142,"feedbackType":"display","text":"Thanks for Participating!"}],"publishedUsers":[],"deleted":false,"webRecommended":false,"version":2}]
+    ],
+    "feedback": [
+      {
+        "feedbackType": "display",
+        "text": "Thanks for Participating!",
+        "id": 4136
+      }
+    ],
+    "webRecommended": false,
+    "inputs": [
+      {
+        "name": "question1",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "question1",
+        "id": 4054,
+        "responseType": "open text",
+        "questionType": "question",
+        "invisibleInput": false
+      },
+      {
+        "name": "question2",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "",
+        "id": 4055,
+        "responseType": "location",
+        "questionType": "question",
+        "invisibleInput": true
+      }
+    ],
+    "questionsChange": false,
+    "id": 4051,
+    "creator": "donti@google.com",
+    "description": "Description"
+  },
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        57600000,
+        61200000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 0,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4041,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed Consent Text",
+    "title": "AndroidTest - Ongoing, Daily",
+    "deleted": false,
+    "version": 2,
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          57600000,
+          61200000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 0,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4041,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "modifyDate": 1372462954815,
+    "fixedDuration": false,
+    "publishedUsers": [
 
+    ],
+    "feedback": [
+      {
+        "feedbackType": "display",
+        "text": "Thanks for Participating!",
+        "id": 4138
+      }
+    ],
+    "webRecommended": false,
+    "inputs": [
+      {
+        "name": "question1",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "question1",
+        "id": 4043,
+        "responseType": "likert",
+        "questionType": "question",
+        "invisibleInput": false
+      },
+      {
+        "name": "question2",
+        "conditional": false,
+        "listChoices": [
+          "choice1",
+          "choice2",
+          "choice3"
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "question2",
+        "id": 4044,
+        "responseType": "list",
+        "questionType": "question",
+        "invisibleInput": false
+      }
+    ],
+    "questionsChange": false,
+    "id": 4040,
+    "creator": "donti@google.com",
+    "description": "Description"
+  },
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        54000000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 3,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4070,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "",
+    "title": "AndroidTest - Ongoing, Monthly",
+    "deleted": false,
+    "version": 2,
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          54000000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 3,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4070,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "modifyDate": 1372718396514,
+    "fixedDuration": false,
+    "publishedUsers": [
+    ],
+    "feedback": [
+      {
+        "feedbackType": "display",
+        "text": "Thanks for Participating!",
+        "id": 4140
+      }
+    ],
+    "webRecommended": false,
+    "inputs": [
+      {
+        "name": "q1",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "q1",
+        "id": 4072,
+        "responseType": "likert",
+        "questionType": "question",
+        "invisibleInput": false
+      }
+    ],
+    "questionsChange": false,
+    "id": 4069,
+    "creator": "donti@google.com",
+    "description": ""
+  },
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 5,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed Consent Text",
+    "title": "AndroidTest - Ongoing, Triggered",
+    "deleted": false,
+    "version": 2,
+    "signalingMechanisms": [
+      {
+        "type": "trigger",
+        "delay": 5000,
+        "eventCode": 0,
+        "id": 4047
+      }
+    ],
+    "modifyDate": 1372463004463,
+    "fixedDuration": false,
+    "publishedUsers": [
+    ],
+    "feedback": [
+      {
+        "feedbackType": "display",
+        "text": "Thanks for Participating!",
+        "id": 4142
+      }
+    ],
+    "webRecommended": false,
+    "inputs": [
+      {
+        "name": "question1",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "question1",
+        "id": 4049,
+        "responseType": "likert",
+        "questionType": "question",
+        "invisibleInput": false
+      }
+    ],
+    "questionsChange": false,
+    "id": 4046,
+    "creator": "donti@google.com",
+    "description": "Description"
+  }
+]
+</pre></code>
 
 **/experiments?short** : <out of date -- short definitions no longer include schedule>
 
-[{"title":"AndroidTest - Fixed, ESM","description":"Description","informedConsentForm":"Informed consent text","creator":"donti@google.com","fixedDuration":false,"id":4051,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}},{"title":"AndroidTest - Ongoing, Daily","description":"Description","informedConsentForm":"Informed Consent Text","creator":"donti@google.com","fixedDuration":false,"id":4040,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4041,"scheduleType":0,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000,61200000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4041,"scheduleType":0,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000,61200000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}},{"title":"AndroidTest - Ongoing, Monthly","description":"","informedConsentForm":"","creator":"donti@google.com","fixedDuration":false,"id":4069,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4070,"scheduleType":3,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[54000000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4070,"scheduleType":3,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[54000000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}},{"title":"AndroidTest - Ongoing, Triggered","description":"Description","informedConsentForm":"Informed Consent Text","creator":"donti@google.com","fixedDuration":false,"id":4046,"signalingMechanisms":[{"type":"trigger","type":"trigger","eventCode":0,"delay":5000,"id":4047}],"schedule":{"type":"signalSchedule","scheduleType":5,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}}]
+<pre><code>
+[
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        57600000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 4,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4052,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed consent text",
+    "title": "AndroidTest - Fixed, ESM",
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          57600000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 4,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4052,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "fixedDuration": false,
+    "id": 4051,
+    "creator": "donti@google.com",
+    "description": "Description"
+  },
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        57600000,
+        61200000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 0,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4041,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed Consent Text",
+    "title": "AndroidTest - Ongoing, Daily",
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          57600000,
+          61200000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 0,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4041,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "fixedDuration": false,
+    "id": 4040,
+    "creator": "donti@google.com",
+    "description": "Description"
+  },
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        54000000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 3,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4070,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "",
+    "title": "AndroidTest - Ongoing, Monthly",
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          54000000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 3,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4070,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "fixedDuration": false,
+    "id": 4069,
+    "creator": "donti@google.com",
+    "description": ""
+  },
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 5,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed Consent Text",
+    "title": "AndroidTest - Ongoing, Triggered",
+    "signalingMechanisms": [
+      {
+        "type": "trigger",
+        "delay": 5000,
+        "eventCode": 0,
+        "id": 4047
+      }
+    ],
+    "fixedDuration": false,
+    "id": 4046,
+    "creator": "donti@google.com",
+    "description": "Description"
+  }
+]
+</pre></code>
 
 
 
 **/experiments?id=4051** :
+<pre><code>
+[
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        57600000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 4,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4052,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed consent text",
+    "title": "AndroidTest - Fixed, ESM",
+    "deleted": false,
+    "version": 2,
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          57600000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 4,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4052,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "modifyDate": 1372463062796,
+    "fixedDuration": false,
+    "publishedUsers": [
 
-[{"title":"AndroidTest - Fixed, ESM","description":"Description","informedConsentForm":"Informed consent text","creator":"donti@google.com","fixedDuration":false,"id":4051,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false},"questionsChange":false,"modifyDate":1372463062796,"inputs":[{"id":4054,"questionType":"question","text":"question1","mandatory":false,"responseType":"open text","likertSteps":5,"name":"question1","conditional":false,"listChoices":[],"invisibleInput":false},{"id":4055,"questionType":"question","text":"","mandatory":false,"responseType":"location","likertSteps":5,"name":"question2","conditional":false,"listChoices":[],"invisibleInput":true}],"feedback":[{"id":4136,"feedbackType":"display","text":"Thanks for Participating!"}],"publishedUsers":[],"deleted":false,"webRecommended":false,"version":2}]
+    ],
+    "feedback": [
+      {
+        "feedbackType": "display",
+        "text": "Thanks for Participating!",
+        "id": 4136
+      }
+    ],
+    "webRecommended": false,
+    "inputs": [
+      {
+        "name": "question1",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "question1",
+        "id": 4054,
+        "responseType": "open text",
+        "questionType": "question",
+        "invisibleInput": false
+      },
+      {
+        "name": "question2",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "",
+        "id": 4055,
+        "responseType": "location",
+        "questionType": "question",
+        "invisibleInput": true
+      }
+    ],
+    "questionsChange": false,
+    "id": 4051,
+    "creator": "donti@google.com",
+    "description": "Description"
+  }
+]
+</pre></code>
+
 
 **/experiments?id=4051,4069** : 
 
-{"title":"AndroidTest - Fixed, ESM","description":"Description","informedConsentForm":"Informed consent text","creator":"donti@google.com","fixedDuration":false,"id":4051,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4052,"scheduleType":4,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[57600000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false},"questionsChange":false,"modifyDate":1372463062796,"inputs":[{"id":4054,"questionType":"question","text":"question1","mandatory":false,"responseType":"open text","likertSteps":5,"name":"question1","conditional":false,"listChoices":[],"invisibleInput":false},{"id":4055,"questionType":"question","text":"","mandatory":false,"responseType":"location","likertSteps":5,"name":"question2","conditional":false,"listChoices":[],"invisibleInput":true}],"feedback":[{"id":4136,"feedbackType":"display","text":"Thanks for Participating!"}],"publishedUsers":[],"deleted":false,"webRecommended":false,"version":2},{"title":"AndroidTest - Ongoing, Monthly","description":"","informedConsentForm":"","creator":"donti@google.com","fixedDuration":false,"id":4069,"signalingMechanisms":[{"type":"signalSchedule","type":"signalSchedule","id":4070,"scheduleType":3,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[54000000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false}],"schedule":{"type":"signalSchedule","type":"signalSchedule","id":4070,"scheduleType":3,"esmFrequency":3,"esmPeriodInDays":0,"esmStartHour":32400000,"esmEndHour":61200000,"times":[54000000],"repeatRate":1,"weekDaysScheduled":0,"nthOfMonth":1,"byDayOfMonth":true,"dayOfMonth":1,"esmWeekends":false,"byDayOfWeek":false},"questionsChange":false,"modifyDate":1372718396514,"inputs":[{"id":4072,"questionType":"question","text":"q1","mandatory":false,"responseType":"likert","likertSteps":5,"name":"q1","conditional":false,"listChoices":[],"invisibleInput":false}],"feedback":[{"id":4140,"feedbackType":"display","text":"Thanks for Participating!"}],"publishedUsers":[],"deleted":false,"webRecommended":false,"version":2}
+<pre><code>
+[
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        57600000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 4,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4052,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "Informed consent text",
+    "title": "AndroidTest - Fixed, ESM",
+    "deleted": false,
+    "version": 2,
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          57600000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 4,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4052,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "modifyDate": 1372463062796,
+    "fixedDuration": false,
+    "publishedUsers": [
+
+    ],
+    "feedback": [
+      {
+        "feedbackType": "display",
+        "text": "Thanks for Participating!",
+        "id": 4136
+      }
+    ],
+    "webRecommended": false,
+    "inputs": [
+      {
+        "name": "question1",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "question1",
+        "id": 4054,
+        "responseType": "open text",
+        "questionType": "question",
+        "invisibleInput": false
+      },
+      {
+        "name": "question2",
+        "conditional": false,
+        "listChoices": [
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "",
+        "id": 4055,
+        "responseType": "location",
+        "questionType": "question",
+        "invisibleInput": true
+      }
+    ],
+    "questionsChange": false,
+    "id": 4051,
+    "creator": "donti@google.com",
+    "description": "Description"
+  },
+  {
+    "schedule": {
+      "repeatRate": 1,
+      "nthOfMonth": 1,
+      "weekDaysScheduled": 0,
+      "esmFrequency": 3,
+      "type": "signalSchedule",
+      "times": [
+        54000000
+      ],
+      "byDayOfWeek": false,
+      "dayOfMonth": 1,
+      "scheduleType": 3,
+      "esmPeriodInDays": 0,
+      "esmWeekends": false,
+      "id": 4070,
+      "esmEndHour": 61200000,
+      "byDayOfMonth": true,
+      "esmStartHour": 32400000
+    },
+    "informedConsentForm": "",
+    "title": "AndroidTest - Ongoing, Monthly",
+    "deleted": false,
+    "version": 2,
+    "signalingMechanisms": [
+      {
+        "repeatRate": 1,
+        "nthOfMonth": 1,
+        "weekDaysScheduled": 0,
+        "esmFrequency": 3,
+        "type": "signalSchedule",
+        "times": [
+          54000000
+        ],
+        "byDayOfWeek": false,
+        "dayOfMonth": 1,
+        "scheduleType": 3,
+        "esmPeriodInDays": 0,
+        "esmWeekends": false,
+        "id": 4070,
+        "esmEndHour": 61200000,
+        "byDayOfMonth": true,
+        "esmStartHour": 32400000
+      }
+    ],
+    "modifyDate": 1372718396514,
+    "fixedDuration": false,
+    "publishedUsers": [
+    ],
+    "feedback": [
+      {
+        "feedbackType": "display",
+        "text": "Thanks for Participating!",
+        "id": 4140
+      }
+    ],
+    "webRecommended": false,
+    "inputs": [
+      {
+        "name": "q1",
+        "conditional": false,
+        "listChoices": [
+
+        ],
+        "likertSteps": 5,
+        "mandatory": false,
+        "text": "q1",
+        "id": 4072,
+        "responseType": "likert",
+        "questionType": "question",
+        "invisibleInput": false
+      }
+    ],
+    "questionsChange": false,
+    "id": 4069,
+    "creator": "donti@google.com",
+    "description": ""
+  }
+]
+</pre></code>
