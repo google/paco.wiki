@@ -77,8 +77,11 @@ There is a script in tools/script to do this.
 <pre><code>
     #/bin/sh
     
-    curl -b ~/.paco_cookie -d '[{ "who" : "<yourid>@gmail.com", "when" : "20100225:08:38:59+0000",
-    "responseTime" : "20100225:08:38:59+0000", "scheduledTime" : "20100225:08:38:59+0000", "appId" : "android_paco", "pacoVersion" : "1", "experimentId" : "1", "responses" : [{ "name" : "q1", "answer" : "hi", "inputId" : "4"}] }]' http://<yourappid>.appspot.com/events
+    curl -b ~/.paco_cookie -d '[{ "who" : "<yourid>@gmail.com", "when" : "20100225:08:38:59+0000", \
+    "responseTime" : "20100225:08:38:59+0000", "scheduledTime" : "20100225:08:38:59+0000", \
+    "appId" : "android_paco", "pacoVersion" : "1", "experimentId" : "1", \
+    "responses" : [{ "name" : "q1", "answer" : "hi", "inputId" : "4"}] }]' \ 
+    http://<yourappid>.appspot.com/events
 </pre></code>
 
 This says to use the cookie store, created by set_paco_cookie.sh, to do an HTTP POST of a Paco event. A Paco event has some basic properties, like who, when, responseTime, scheduledTime (probably null in this scenario), and then a tuple of key value pairs, called "responses" which contain the responses to the inputs of the experiment. 
