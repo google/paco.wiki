@@ -20,4 +20,5 @@ _Note: ios-init is our integration branch for iOS at the moment. It is the stabl
 **iOS development**
 * TBD. drop us a line until we put up an iOS dev page.
 
+### Other useful stuff, Architecture notes, etc...
 For other useful information, visit our other pages: https://github.com/google/paco/wiki/_pages
