@@ -1,4 +1,4 @@
-# How to translate Paco to a new language
+_How to translate Paco to a new language_
 
 # Introduction
 
