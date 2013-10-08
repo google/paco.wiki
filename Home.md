@@ -26,5 +26,5 @@ _**Note**: ['ios-init'](https://github.com/google/paco/tree/ios-init) is our int
 * Paco Users: https://groups.google.com/forum/#!forum/paco-users
 
 ### Other useful stuff, Architecture notes, etc...
-* [Architecture Overview](https://github.com/google/paco/wiki/An-Architecture-Overview)
+* [Architecture Overview](https://github.com/google/paco/wiki/An-Architecture-Overview-(Start-here))
 * For other useful information, visit our other pages: https://github.com/google/paco/wiki/_pages
