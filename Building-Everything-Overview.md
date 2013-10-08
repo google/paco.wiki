@@ -82,7 +82,11 @@ You can just sideload the app on your phone, or, if you would like to test again
 ### Getting Help on Commands
 
 **Android App** In the Paco source directory, run, 
+<pre><code>
     ant -p
+</pre></code>
 
 **AppEngine Server App** In the Paco-Server source directory, run, 
+<pre><code>
     ant -f antbuild.xml -p
+</pre></code>
