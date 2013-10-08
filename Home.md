@@ -10,9 +10,9 @@ To learn more about using Paco, go to http://www.pacoapp.com/
 1. Once you have it working, formatted to our style guide and unit tested, send us a pull request.
 
 ### Getting Started in Development
-_**Note**: Develop is our integration branch for Android and Server. It is the stable version of what's in prod._
+_**Note**: ['develop'](https://github.com/google/paco/tree/develop) is our integration branch for Android and Server. It is the stable version of what's in prod._
 
-_**Note**: ios-init is our integration branch for iOS at the moment. It is the stable head of ios development._
+_**Note**: ['ios-init'](https://github.com/google/paco/tree/ios-init) is our integration branch for iOS at the moment. It is the stable head of ios development._
 
 **Server and Android code:**
 * https://github.com/google/paco/wiki/Paco-Dev-On-Mac
