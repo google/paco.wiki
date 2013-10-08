@@ -1,4 +1,4 @@
-### Every system has an architecture. This is Paco's.
+_Every system has an architecture. This is Paco's._
 
 # Introduction
 
