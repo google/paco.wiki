@@ -4,17 +4,16 @@ To see more from the user perspective go to http://www.pacoapp.com/
 ***
 ### This site is for developers wanting to contribute to Paco.
 
-First, check out our project milestones: https://github.com/google/paco/issues/milestones.
+1. First, check out our project milestones: https://github.com/google/paco/issues/milestones.
+1. Find an issue you'd like to work on, preferably in the milestones, or. in the issue tracker: https://github.com/google/paco/issues?labels=&milestone=&page=1&state=open 
 
-Find an issue you'd like to work on, preferably in the milestones, or. in the issue tracker: https://github.com/google/paco/issues?labels=&milestone=&page=1&state=open 
+1. Once you have it working, formatted to our style guide and unit tested, send us a pull request.
 
-Once you have it working, formatted to our style guide and unit tested, send us a pull request.
+### Getting Started in Development
+**Server and Android code:**
+https://github.com/google/paco/wiki/Paco-Dev-On-Mac
 
-Getting Started in Development:
-* Server and Android code:
-* * https://github.com/google/paco/wiki/Paco-Dev-On-Mac
-
-* iOS development:
-* * drop us a line until we put up an iOS dev page.
+**iOS development**
+TBD. drop us a line until we put up an iOS dev page.
 
 For other useful information, visit our other pages: https://github.com/google/paco/wiki/_pages
