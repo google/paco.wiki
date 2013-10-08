@@ -1,4 +1,4 @@
-# There is a small query language to the /events endpoint that allows narrowing the events returned.
+### There is a small query language to the /events endpoint that allows narrowing the events returned.
 
 # Introduction
 
