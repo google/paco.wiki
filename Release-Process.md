@@ -1,4 +1,4 @@
-# Quick notes about Paco releases. Mostly focused on branches.
+_Quick notes about Paco releases. Mostly focused on branches._
 
 # Introduction
 
