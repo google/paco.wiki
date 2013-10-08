@@ -21,9 +21,9 @@ _Note: ios-init is our integration branch for iOS at the moment. It is the stabl
 * TBD. drop us a line until we put up an iOS dev page.
 
 ### Mailing Lists
-Paco Developers: https://groups.google.com/forum/#!forum/paco-developers
-Paco Announcements: https://groups.google.com/forum/#!forum/paco-announcements
-Paco Users: https://groups.google.com/forum/#!forum/paco-users
+* Paco Developers: https://groups.google.com/forum/#!forum/paco-developers
+* Paco Announcements: https://groups.google.com/forum/#!forum/paco-announcements
+* Paco Users: https://groups.google.com/forum/#!forum/paco-users
 
 ### Other useful stuff, Architecture notes, etc...
 For other useful information, visit our other pages: https://github.com/google/paco/wiki/_pages
