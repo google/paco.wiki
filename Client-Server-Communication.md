@@ -1,4 +1,4 @@
-### Who says what to whom, and how.
+_Who says what to whom, and how._
 
 # Introduction
 
