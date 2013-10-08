@@ -1,4 +1,4 @@
-### Overview of the Android App.
+_Overview of the Android App._
 
 # Introduction
 
