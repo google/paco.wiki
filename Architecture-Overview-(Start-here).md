@@ -22,6 +22,6 @@ Each of the clients operates according to the:
 
 ### Other System Components & Utilities
 Some other parts we think are useful are utilities for mashing up the data coming out of the server or the phone. More on that later.
-* [Command-Line-Tools] (curl) for http retrieval and posting
+* (Command-Line-Tools) (curl) for http retrieval and posting
 * SmallPacoEventQueryLanguage for narrowing searches for events when using http directly
 * SampleJavaHttpClient using ClientLogin auth
