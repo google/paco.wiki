@@ -7,7 +7,7 @@ Paco is designed to be as simple as possible without being simplistic. We keep i
 # Details
 ### Paco is composed of four main systems
 
-* Server Architecture - Right now, an AppEngine Java Server using backends and other services for processing data. 
+* [Server Architecture](https://github.com/google/paco/wiki/Server-Architecture) - Right now, an AppEngine Java Server using backends and other services for processing data. 
 * Web Client Architecture
     A web client, made with GWT and JDO (currently). Used for designing experiments as well as responding to experiments and doing experiment management.
 * Android Client
