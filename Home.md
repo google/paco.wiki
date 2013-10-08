@@ -15,9 +15,9 @@ _Note: Develop is our integration branch for Android and Server. It is the stabl
 _Note: ios-init is our integration branch for iOS at the moment. It is the stable head of ios development._
 
 **Server and Android code:**
-https://github.com/google/paco/wiki/Paco-Dev-On-Mac
+* https://github.com/google/paco/wiki/Paco-Dev-On-Mac
 
 **iOS development**
-TBD. drop us a line until we put up an iOS dev page.
+* TBD. drop us a line until we put up an iOS dev page.
 
 For other useful information, visit our other pages: https://github.com/google/paco/wiki/_pages
