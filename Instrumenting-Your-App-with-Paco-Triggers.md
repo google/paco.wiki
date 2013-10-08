@@ -2,7 +2,7 @@ _You can trigger a user to respond to an experiment by sending Paco a Broadcast 
 
 **This allows inter-app communication for two main uses:**
 * Conducting User Experience Research by instrumenting the Android app to be studied
-* Building additional functionality as separate apps that triggers Paco experiments
+* Building additional functionality as separate apps that can trigger Paco experiments
 
 ### How it Works
 When the user of your app causes an action which you instrumented to execute, the broadcast call to Paco will execute.</br>
