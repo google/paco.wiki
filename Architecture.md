@@ -2,15 +2,18 @@
 
 # Introduction
 
-Paco is supposed to be simple. I am still not sure the idea is right, or the design is right. Also, it is a prototype. You have been warned. That said - it works for lots of useful purposes (no warranties though).
+Paco is designed to be as simple as possible without being simplistic. We keep iterating the design based on findings from each study. So far, Paco has been used for over 500 studies and we are still learning. 
 
 # Details
+Paco is composed of four main systems:
 
-There are two obvious parts:
-- [[Server Architecture|Server]] - Right now, an AppEngine Java Server using GWT and JDO (currently) where experiments and data are kept
-- [[Client Architecture|Client App]] - Right now, an Android 2.2+ app where experiments are run and data is kept
-And then the third obvious part:
-- ClientServerCommunication - How they talk to each other
+- [[Server Architecture|Backend Server]] - Right now, an AppEngine Java Server using backends and other services for processing data. 
+- [[Web client Architecture|Web Client]] - A web client, made with GWT and JDO (currently). Used for designing experiments as well as responding to experiments and doing experiment management.
+- [[Android Client Architecture|Android Client]] - An Android 2.2+ app where experiments are run and data is kept.
+- [[iOS Client Architecture|iOS Client]] - An iOS 7 app where experiments are run and data is kept.
+
+Each of the clients operates according to the:
+- ClientServerCommunication - The server endpoints and data transfer between client and server.
   
 Some other parts we think are useful are utilities for mashing up the data coming out of the server or the phone. More on that later.
 - CommandLineTools (curl) for http retrieval and posting
