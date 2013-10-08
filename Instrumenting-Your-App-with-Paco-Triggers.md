@@ -14,7 +14,7 @@ _You can trigger a user to respond to an experiment by sending Paco a Broadcast 
 <pre><code>
     // @param String sourceIdentifier This uniquely identifies your action and is
     //   specified in your Paco Experiment as the source action.
-    private void notifyPaco(String sourceIdentifier) {    
+    private void notifyPaco(String sourceIdentifier) {
         Intent i = new Intent("com.pacoapp.paco.action.PACO_TRIGGER");
         i.putExtra("sourceIdentifier", sourceIdentifier);
         sendBroadcast(i);
