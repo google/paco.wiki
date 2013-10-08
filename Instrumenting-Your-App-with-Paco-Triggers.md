@@ -10,12 +10,12 @@ Then you can create an experiment that listens for your trigger to notify the us
 * Building additional functionality as separate apps that triggers Paco experiments
 
 # Steps to Instrument Your App
-1. Add the following code to your system and call it at the place in your app where you want to trigger Paco.
+1. Add the following helper function to your system.
 <pre><code>
 /**
- * @param String sourceIdentifier This unique identifies your action and is
- *     specified in your Paco Experiment as the source action.
- */
+ @param String sourceIdentifier This unique identifies your action and is
+    specified in your Paco Experiment as the source action.
+*/
 private void notifyPaco(String sourceIdentifier) {    
     // This is the broadcast event that Paco listens for.
     Intent i = new Intent("com.pacoapp.paco.action.PACO_TRIGGER");
@@ -24,6 +24,7 @@ private void notifyPaco(String sourceIdentifier) {
     sendBroadcast(i);
   }
 </pre></code>
+1. Call the helper at the point where you want to trigger Paco
 <pre><code>
     notifyPaco("myAppEventIDString");
 </pre></code>
