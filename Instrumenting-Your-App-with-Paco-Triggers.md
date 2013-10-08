@@ -25,7 +25,7 @@ _You can trigger a user to respond to an experiment by sending Paco a Broadcast 
     notifyPaco("myAppEventIDString");
 </pre></code>
 
-### Building an Experiment to listen for that Trigger.
+### Building an Experiment to Listen for that Trigger.
 1. Go to the [Paco admin screen](http://www.pacoapp.com/)
 1. Go to 'Administer Experiments/ Create New Experiment'
 1. For 'Choose Signaling Mechanism', select 'Triggered Signaling'
