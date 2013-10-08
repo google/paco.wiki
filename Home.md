@@ -1,6 +1,6 @@
 ### PACO is a tool for building your own personal science experiments!
 _In minutes!!_ 
-To see more from the user perspective go to http://www.pacoapp.com/
+To learn more about using Paco, go to http://www.pacoapp.com/
 ***
 ### This site is for developers wanting to contribute to Paco.
 
@@ -19,6 +19,11 @@ _Note: ios-init is our integration branch for iOS at the moment. It is the stabl
 
 **iOS development**
 * TBD. drop us a line until we put up an iOS dev page.
+
+**Mailing Lists**
+Paco Developers: https://groups.google.com/forum/#!forum/paco-developers
+Paco Announcements: https://groups.google.com/forum/#!forum/paco-announcements
+Paco Users: https://groups.google.com/forum/#!forum/paco-users
 
 ### Other useful stuff, Architecture notes, etc...
 For other useful information, visit our other pages: https://github.com/google/paco/wiki/_pages
