@@ -13,7 +13,7 @@ Paco is designed to be as simple as possible without being simplistic. We keep i
     A web client, made with GWT and JDO (currently). Used for designing experiments as well as responding to experiments and doing experiment management.
 * [Android Client Architecture](https://github.com/google/paco/wiki/Android-Client-Architecture)
     An Android 2.2+ app where participants manage and respond to 
-* [iOS Client Architecture[(https://github.com/google/paco/wiki/iOS-Client-Architecture)
+* [iOS Client Architecture](https://github.com/google/paco/wiki/iOS-Client-Architecture)
     An iOS 7 app where participants manage and respond to experiments.
 
 Each of the clients operates according to the:
