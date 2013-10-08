@@ -5,9 +5,9 @@ _You can trigger a user to respond to an experiment by sending Paco a Broadcast 
 * Building additional functionality as separate apps that can trigger Paco experiments
 
 ### How it Works
-When the user of your app causes an action which you instrumented to execute, the broadcast call to Paco will execute.</br>
-Paco is listening for these Paco Trigger Broadcast events. </br>
-If there is an running experiment that is listening for the Source Identifier, Paco will create a Notification for that experiment informing the user to respond.
+1. When the user of your app causes an action which you instrumented to execute, the broadcast call to Paco will execute.
+1. Paco is listening for these Paco Trigger Broadcast events.
+1. If there is an running experiment that is listening for the Source Identifier, Paco will create a Notification for that experiment informing the user to respond.
 
 ### Steps to Trigger Paco from Your App
 1. Add the following helper function to your system.
