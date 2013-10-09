@@ -53,8 +53,11 @@ System changes include network connected, reboot, package update, timezone chang
 Whenever an Experiment is asked for its next scheduled signal, it computes the schedule according to its
 schedule type. It may be a self report experiment, a triggered experiment, or a scheduled experiment. See the discussion of Signaling Mechanisms next.
 
-### A very important part of the system is the [SignalingMechanisms](Signaling-Mechanisms) that drives notifications to the user to respond. 
+**Signaling Mechanisms**
+A very important part of the system is the [SignalingMechanisms](Signaling-Mechanisms) that drives notifications to the user to respond. 
 
-### The Feedback rendering currently uses an [embedded webview](Embedded-Webview-Android) into which we have injected a javascript interface for enabling custom displays based on the data collected in the previous sample. We are moving to use an embedded web view for custom html experiment execution.
+**Embedded Webview for Feedback and Experiment Rendering**
+The Feedback rendering currently uses an [embedded webview](Embedded-Webview-Android) into which we have injected a javascript interface for enabling custom displays based on the data collected in the previous sample. We are moving to use an embedded web view for custom html experiment execution.
 
-### The data model currently uses the ContentProvider to store parts of experiments and the events as separate tables. This has created a migration nightmare at the speed with which we add features to the experiment definition. We are migrating to a model that mostly stores the experiment as json so as to facilitate more rapid change in the experiment definitions. This will also benefit us by allowing us to use json for parceling as well. 
+**Data Model**
+The data model currently uses the ContentProvider to store parts of experiments and the events as separate tables. This has created a migration nightmare at the speed with which we add features to the experiment definition. We are migrating to a model that mostly stores the experiment as json so as to facilitate more rapid change in the experiment definitions. This will also benefit us by allowing us to use json for parceling as well. 
