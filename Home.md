@@ -7,8 +7,8 @@ To learn more about using Paco, go to http://www.pacoapp.com/
 1. First, check out our project milestones: https://github.com/google/paco/issues/milestones.
 1. Find an issue you'd like to work on, preferably in the milestones, or. in the issue tracker: https://github.com/google/paco/issues?labels=&milestone=&page=1&state=open 
 
-1. Once you have it working, formatted to our [style guide](https://github.com/google/paco/wiki/Style-Guides) and unit tested, send us a pull request.
-NOTE: For first time submitters, Google requires us to get a Contributor License Agreement stating that the code you are submitting will be your own intellectual property free for you to submit. You can fill it out here: [Individual Contributor License Agreement](https://developers.google.com/open-source/cla/individual)
+1. Once you have it working, formatted to our [style guide](https://github.com/google/paco/wiki/Style-Guides) and unit tested, send us a pull request.  
+**NOTE:** For first time submitters, Google requires us to get a Contributor License Agreement stating that the code you are submitting will be your own intellectual property free for you to submit. You can fill it out here: [Individual Contributor License Agreement](https://developers.google.com/open-source/cla/individual)
 
 ### Getting Started in Development
 _**Note**: ['develop'](https://github.com/google/paco/tree/develop) is our integration branch for Android and Server. It is the stable version of what's in prod._
