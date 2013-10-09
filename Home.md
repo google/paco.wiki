@@ -7,7 +7,7 @@ To learn more about using Paco, go to http://www.pacoapp.com/
 1. First, check out our project milestones: https://github.com/google/paco/issues/milestones.
 1. Find an issue you'd like to work on, preferably in the milestones, or. in the issue tracker: https://github.com/google/paco/issues?labels=&milestone=&page=1&state=open 
 
-1. Once you have it working, formatted to our style guide and unit tested, send us a pull request.
+1. Once you have it working, formatted to our [style guide](Style-Guides) and unit tested, send us a pull request.
 
 ### Getting Started in Development
 _**Note**: ['develop'](https://github.com/google/paco/tree/develop) is our integration branch for Android and Server. It is the stable version of what's in prod._
