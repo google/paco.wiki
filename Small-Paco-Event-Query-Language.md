@@ -7,7 +7,7 @@ There is a simple query language for retrieving select events. It allows queryin
 You can also append &json or &csv to get json or csv output respectively instead of an html table.
 
 ## BNF Grammar
-`
+<pre><code>
     param_string :: 'q=\'' keyvalue_pair_list '\'' 
     keyvalue_pair_list :: EMPTY |keyvalue_pair (':' keyvalue_pair)* 
     EMPTY :: '' 
@@ -23,18 +23,18 @@ You can also append &json or &csv to get json or csv output respectively instead
     quoted_word :: quote plain_word quote
     quote :: ' | " 
     plain_word :: [0-9a-zA-Z_ ]+  
-`
+</pre></code>
   
  Examples
-`
+<pre><code>
     q='experimentName=My Experiment'
-`
-`
+</pre></code>
+<pre><code>
     q='experimentId=<ExperimentIdFromServer>'
-`
-`
+</pre></code>
+<pre><code>
     q='experimentId=<ExperimentIdFromServer>:who=<yourID>@gmail.com'
-`
-'
+</pre></code>
+<pre><code>
     q='experimentId=<ExperimentIdFromServer>:date_range=20090831-20090902'
-` 
+</pre></code>
