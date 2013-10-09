@@ -10,9 +10,9 @@ Paco is designed to be as simple as possible without being simplistic. We keep i
 * [Server Architecture](https://github.com/google/paco/wiki/Server-Architecture)
     Right now, an AppEngine Java Server using backends and other services for processing data. 
 * [Web Client Architecture](https://github.com/google/paco/wiki/Web-Client-Architecture)
-    A web client, made with GWT and JDO (currently). Used for designing experiments as well as responding to experiments and doing experiment management.
+    A web client, made with GWT. It is used for designing experiments, monitoring experiments, responding to web experiments, data export and various other experiment management tasks.
 * [Android Client Architecture](https://github.com/google/paco/wiki/Android-Client-Architecture)
-    An Android 2.2+ app where participants manage and respond to 
+    An Android 2.2+ app where participants manage and respond to experiments.
 * [iOS Client Architecture](https://github.com/google/paco/wiki/iOS-Client-Architecture)
     An iOS 7 app where participants manage and respond to experiments.
 
