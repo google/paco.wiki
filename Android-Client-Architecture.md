@@ -16,7 +16,8 @@ Highlights:
 ### App Lifecycle Overview
 Paco starts as a simple application. The user authenticates their Google credentials and is allowed to Find Experiments. This involves either querying the server for their personal experiments (those published to them or created by them) or querying for public experiments (those published to all). 
 
-When it downloads an experiment definition at this stage, it gets a lightweight version of the experiment. If the user joins the experiment, the app downloads the full definition and stores it in the Experiment Content provider. 
+When it downloads an experiment definition at this stage, it gets a lightweight version of the experiment. If the user joins the experiment, the app downloads the full definition and stores it in the Experiment Content provider. It also records a JOIN event that will be sent to the server just like a standard response to let the researcher know that the user has joined.
+
 If the experiment has a schedule-based signaling mechanism, then the app starts the BeeperService which will reset the scheduled hardware wakeup alarm to fire at the next most recent experiment signal. We set only one hardware alarm so as to make it easier to manage cleanup and reset after reboot, package update, timezone change, or joining/leaving of experiments.
 
 The app does nothing else until it is woken up by the hardware wakeup alarm. It then does several tasks. 
@@ -51,7 +52,11 @@ System changes include network connected, reboot, package update, timezone chang
 1. It continues while there is network until it has uploaded all events.
 
 Whenever an Experiment is asked for its next scheduled signal, it computes the schedule according to its
-schedule type. It may be a self report experiment, a triggered experiment, or a scheduled experiment. See the discussion of Signaling Mechanisms next.
+schedule type. It may be a self report experiment, a triggered experiment, or a scheduled experiment. See the discussion of Signaling Mechanisms in the next section.
+
+When an experiment is over (it has a fixed start and end date), it will not return next scheduled times.
+
+If a user stops an experiment, the app will record an JOINED=false event and sent it to the server.
 
 **Signaling Mechanisms**
 
@@ -64,3 +69,15 @@ The Feedback rendering currently uses an [embedded webview](Embedded-Webview-And
 **Data Model**
 
 The data model currently uses the ContentProvider to store parts of experiments and the events as separate tables. This has created a migration nightmare at the speed with which we add features to the experiment definition. We are migrating to a model that mostly stores the experiment as json so as to facilitate more rapid change in the experiment definitions. This will also benefit us by allowing us to use json for parceling as well. 
+
+** Photo Input **
+Paco supports an input item for a Photo. This prompts the user to either take a picture with the Camera, or to pick a photo from the Gallery app.
+Paco launches the Camera app using the Activity Intent for the Camera and waits for the result, which is the url on the sd card of the photo just taken. Paco creates a thumbnail of the image to show as feedback to the user on the experiment executor form.
+If the user picks a Gallery image, then we launch the Gallery app and wait for the url of the picture selected and act as for the Camera choice.
+When we upload photos, currently, we base64 encode them into the json event payload. The server stores them in the datastore as a blob.
+
+We will move to using the ImageService or the Cloud service to allow us to serve images back for report generation.
+
+
+** Location Input **
+The location input will cause the LocationManager service to be turned on when the experiment is registered. The trick is that the location service should have gotten a signal by the time the user is ready to save their response.
