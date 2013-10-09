@@ -4,6 +4,7 @@ _Every system has an architecture. This is Paco's._
 
 Paco is designed to be as simple as possible without being simplistic. We keep iterating the design based on findings from each study. So far, Paco has been used for over 500 studies and we are still learning. 
 
+
 # Details
 ### Paco is composed of four main systems
 
