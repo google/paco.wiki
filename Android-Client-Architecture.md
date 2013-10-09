@@ -81,3 +81,9 @@ We will move to using the ImageService or the Cloud service to allow us to serve
 
 ** Location Input **
 The location input will cause the LocationManager service to be turned on when the experiment is registered. The trick is that the location service should have gotten a signal by the time the user is ready to save their response.
+
+** Process Polling for App Launch Triggering **
+Check the [Background Process Polling Page](https://github.com/google/paco/wiki/Background-Process-Polling-on-Android).
+
+** Generalized Polling for Android **
+This is future work. Check [Generalized Polling for Android](Generalized-Android-Polling) for the current design ideas.
