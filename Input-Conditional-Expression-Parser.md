@@ -1,4 +1,4 @@
-# Overview of basic parser for evaluating conditional inputs.
+_Overview of basic parser for evaluating conditional inputs._
 
 # Introduction
 
