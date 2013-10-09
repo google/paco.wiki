@@ -1,3 +1,5 @@
+This page is replaced mostly by the [Paco Dev on Mac](https://github.com/google/paco/wiki/Paco-Dev-On-Mac)
+
 _How to Build the Pieces of Paco_
 
 # Introduction
