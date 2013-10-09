@@ -2,7 +2,7 @@
 
 # Introduction
 
-In order to add some interesting branching of questions (Inputs), there is a small Antlr-based parser for evaluating conditional expressions attached to Inputs to determine whether they should be collected or not.
+In order to allow conditional display (also known in surveys as skip logic) of questions (Inputs), there is a small Antlr-based parser for evaluating conditional expressions attached to Inputs to determine whether they should be collected or not.
 
 It is currently only used on the Android client in the ExperimentExecutor when the user is answering inputs. It should also be employed on the server to do validation of experiment creation and editing. 
 
