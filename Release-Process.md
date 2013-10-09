@@ -11,7 +11,10 @@ Other branches will be used for features.
 To add features to Paco: 
 1. Pick a feature off the issue tracker
 1. clone the 'develop' branch
-1. modify code to implement change. Observe the Java-Style-Guide, iOS-Style-Guide, or Javascript-Style-Guide.
-1. unit test code
+1. modify code to implement change. Observe the appropriate style guide
+   * [Java Style Guide](Java-Style-Guide)
+   * [iOS Style Guide](iOS-Style-Guide)
+   * [Javascript Style Guide](Javascript-Style-Guide)
+1. unit test code using JUnit
 1. then send us a pull request
 
