@@ -2,6 +2,7 @@ Ours is mostly the [Sun standard](http://www.oracle.com/technetwork/java/javase/
 * We use a two character indent. 
 * Everything should be in UTF-8
 * Spaces not tabs
+* Braces on the same line
 
 Use Javadoc on public methods. Try to be coherent. 
 
