@@ -2,7 +2,7 @@ _Overview of the Paco Server_
 
 # Introduction
 
-Here is a high-level description of the Paco server.
+The server is relatively simple because the phone clients do most of the scheduling work and network synchronization work. Here is a high-level set of features of the Paco server. 
 - It serves requests via servlets and gwt-rpc. It is currently hosted on AppEngine Java.
 - It uses JDO as the interface to the AppEngine datastore. This is being replaced by the low-level data api.
 - We use GWT as the web client framework.
@@ -44,4 +44,3 @@ The current plan is to change the way requests work so that not as much data is 
 We now allow users to join experiments on the web for the purpose of responding on the web. Currently, Join events are recorded in the event table to simplify the storage system. Now, we find that it would be nice to query just for the experiments a user has joined without the overhead of scanning the Events table. So, we will be implementing a Joined table to easily retrieve this information. 
 
 We will then use this to allow a user to synchronize their experiments across the various clients they use: Android, iOS tablet, web client. We expect to reuse an existing synchronization mechanism, but will build one if we can't find a suitable one.
-
