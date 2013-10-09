@@ -25,5 +25,5 @@ Each of the clients operates according to the:
 Some other parts we think are useful are utilities for mashing up the data coming out of the server or the phone. More on that later.
 * [Commandline Tools](https://github.com/google/paco/wiki/Command-Line-Tools) (curl) for http retrieval and posting
 * [Translating Paco into new languages](https://github.com/google/paco/wiki/Translating-Paco)
-* []()
+* [Triggering Paco from your Android App](https://github.com/google/paco/wiki/Instrumenting-Your-App-with-Paco-Triggers)
 * [Small Paco Event Query Language](https://github.com/google/paco/wiki/Small-Paco-Event-Query-Language) for narrowing searches for events when using http directly
