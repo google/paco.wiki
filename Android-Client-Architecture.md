@@ -19,7 +19,8 @@ Paco starts as a simple application. The user authenticates their Google credent
 When it downloads an experiment definition at this stage, it gets a lightweight version of the experiment. If the user joins the experiment, the app downloads the full definition and stores it in the Experiment Content provider. 
 If the experiment has a schedule-based signaling mechanism, then the app starts the BeeperService which will reset the scheduled hardware wakeup alarm to fire at the next most recent experiment signal. We set only one hardware alarm so as to make it easier to manage cleanup and reset after reboot, package update, timezone change, or joining/leaving of experiments.
 
-The app does nothing else until it is woken up by the hardware wakeup alarm. It then does several tasks.  
+The app does nothing else until it is woken up by the hardware wakeup alarm. It then does several tasks. 
+ 
 1. It creates an Android Notification to alert the user to respond
 1. It records this notification in a datastore table to allow restoration after reboots
 1. It creates an alarm to timeout that notification according to its timeout parameter
@@ -28,17 +29,20 @@ The app does nothing else until it is woken up by the hardware wakeup alarm. It 
 When the timeout alarm goes off, if the user has not responded, it cancels the notification and records a missed response event to indicate that the user did not reply.  
 
 If, instead, the user responds to the notification in time, by clicking, then   
+
 1. It will take the user into the app to the ExperimentExecutor
 1. which will render the experiment inputs and await the users responses.
 
 When the user responds and saves their response    
+
 1. The app records the responses as an event.
 1. It cancels the notification.
 1. It notifies the SyncService that there is work to do to upload events to the server datastore.
 
 The SyncService is responsible for uploading any recorded events that have not yet been uploaded. 
 It is called whenever a system change occurs or when the user has responded to an experiment.
-System changes include network connected, reboot, package update, timezone change, and others.    
+System changes include network connected, reboot, package update, timezone change, and others. 
+   
 1. When woken, it checks if there is network.
 1. If there is it looks for any events that have not yet been uploaded.
 1. It batches them into small groups and tries to upload them to the server.
