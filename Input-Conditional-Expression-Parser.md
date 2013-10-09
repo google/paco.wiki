@@ -9,16 +9,17 @@ It is currently only used on the Android client in the ExperimentExecutor when t
 Essentially it allows evaluation of simple or compound clauses about the numeric values to inputs.
 
 For example,
-
+<pre><code>
 - questionOne == 1
 - questionOne < 3 || questionOne > 5
+</pre></code>
 
 questionOne would reference the name of another input in the experiment.
 It supports basic equality and difference comparators on number values.
 It allows joining of expressions with and (&&) and or (||).
 
 # Antlr Grammar
-
+<pre><code>
 grammar QuestionCondition;
 @header {
 package com.google.android.apps.paco.questioncondparser;
@@ -114,3 +115,4 @@ EQ      :        '=' | '==';
 LT      :        '<';
 GT      :        '>';
 NE      :       '!=' ;
+</pre></code>
