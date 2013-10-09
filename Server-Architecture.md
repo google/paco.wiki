@@ -6,9 +6,10 @@ Here is a high-level description of the Paco server.
 - It serves requests via servlets and gwt-rpc. It is currently hosted on AppEngine Java.
 - It uses JDO as the interface to the AppEngine datastore. This is being replaced by the low-level data api.
 - We use GWT as the web client framework.
-- There is a layer of DTOs for sending data from the server to the GWT client over GWT-RPC. This is pretty annoying. As it is a redundant data definition. We have moved that to the shared directory.
+- There is a layer of DTOs for sending data from the server to the GWT client over GWT-RPC. This is pretty annoying. As it is a redundant data definition. We have moved that to a shared set of objects and are removing the JDO objects.
 - The Android client speaks to the http interface to GET and PUT with JSON payloads.
 - We use AppEngine's UserService to handle authentication.
+- We use backend servers to do report generation on demand.
  
 
 # Details
