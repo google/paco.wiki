@@ -8,7 +8,7 @@ Master will be used for milestone releases.
 
 Other branches will be used for features. 
 
-To add features to Paco: 
+**To add features to Paco**
 1. Pick a feature off the issue tracker
 1. clone the 'develop' branch
 1. modify code to implement change. Observe the appropriate [style guide](Style-Guides)
