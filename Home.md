@@ -1,10 +1,19 @@
-### PACO is a tool for building your own personal science experiments!
-_In minutes!!_ 
+### PACO is a mobile platform for behavioral science
+
+### What does that mean?
+
+It's a tool for building your own personal science experiments, trackers, and changers! _In minutes!!_ _Without programming!!_
+ 
+It's a tool for understanding behavior better! Your's and/or others'
+
+It's a tool that aims for better living through better understanding of behavior
+
+
 To learn more about using Paco, go to http://www.pacoapp.com/
 ***
 ### This site is for developers wanting to contribute to Paco.
 
-1. First, check out our project milestones: https://github.com/google/paco/issues/milestones.
+1. First, check out our [Road Map](https://github.com/google/paco/wiki/Road%20Map) and our project milestones: https://github.com/google/paco/issues/milestones.
 1. Find an issue you'd like to work on, preferably in the milestones, or. in the issue tracker: https://github.com/google/paco/issues?labels=&milestone=&page=1&state=open 
 
 1. Once you have it working, formatted to our [style guide](https://github.com/google/paco/wiki/Style-Guides) and unit tested, send us a pull request.  
