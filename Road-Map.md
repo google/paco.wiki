@@ -8,7 +8,7 @@ Paco should give researchers and individuals tools to easily build experiments t
 * It should be easy to deploy and monitor these experiments.
 * It should be easy to pull the data out for analysis. 
 * It should be easy to analyze data across multiple experiments.
-* It should be easy to share data and experimental designs when appropriate and with permission to create meta-studies.
+* It should be easy to share data and experimental designs when appropriate and with permission to facilitate propagation of good experiments, replication of results, and in order to create meta-studies.
 * It should be easy to compare behavioral theories and protocols to one another by virtue of a common definition and execution platform.
 * It should be easy to create visually exciting and nuanced behavioral experiments with a little programming ability.
 * It should allow those who want to participate in studies and those who want to conduct studies to easily find each other.
