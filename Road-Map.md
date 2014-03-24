@@ -1,6 +1,7 @@
-### Paco's goal is to be the ultimate behavioral research toolset for researchers and for individuals
+### Paco's goal is to improve individuals' quality of life
+By enabling better creation of behavioral science-based tools for researchers and individuals, we hope to aid the progress of behavioral science and the discovery of research-vetted, theoretically-sound tools to help everyone understand and improve their own lives.
 
-**What does that mean?**
+**What does that mean more concretely?**
 
 Paco should give researchers and individuals tools to easily build experiments to study behavior and to implement and evaluate behavior change theories.
 
