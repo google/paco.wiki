@@ -17,26 +17,32 @@ Paco should give researchers and individuals tools to easily build experiments t
 
 ## Creation of Experiments
 Most experiments should require no programming, merely specification of the experimental definition. This definition should include:
-**When to collect data **
-     * time-based signaling, e.g., random, fixed, adaptive
-     * event-based signaling, e.g., geo-fencing, activity on phone, changes in environment
 
-**What data to collect **
-     * first-person experiential data
-     * sensor data (accelerometry, location, photo, audio, video, barometry, temperature, light, humidity, noise)
+**What data to collect**
+* first-person experiential data
+* sensor data (accelerometry, location, photo, audio, video, barometry, temperature, light, humidity, noise)
+
+**When to collect data**
+* time-based signaling, e.g., random, fixed, adaptive
+* event-based signaling, e.g., geo-fencing, activity on phone, changes in environment
 
 **How to collect it**
-     * Active interrogation of user
-     * Passive sampling of sensors
+* Active interrogation of user
+* Passive sampling of sensors
 
-**What to do with it**
-     * Process for later analysis
-     * Use to compute intervention protocol responses (adaptive or dynamic feedback)
-     * Share with researchers, share with friends, keep completely private
+**What to do with the data**
+* Process for later analysis
+* Use to compute intervention protocol responses (adaptive or dynamic feedback)
+* Share with researchers, share with friends, keep completely private
 
-## Custom Experiment definition
+**Custom Experiment definition**
+
 It is also necessary to break out of the predefined definition mechanisms and provide a more powerful means to define behavioral experiments. To this end, Paco provides the ability to define the collection and feedback parts of experiments as HTML, Javascript and CSS. A web programmer can easily use the Paco api to create new input forms and new output forms.
 
 In the future, the full experimental definition will be adaptable while running. This would include the signaling mechanisms as well as the items being collected and how feedback is displayed to the user.
+
+**More Expressive Signaling Mechanisms**
+
+We are in the midst of refactoring the design of experiment signaling to allow composite or compound schedules and triggers to data collection.
 
       
