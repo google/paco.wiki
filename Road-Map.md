@@ -36,7 +36,7 @@ Most experiments should require no programming, merely specification of the expe
 * Use to compute intervention protocol responses (adaptive or dynamic feedback)
 * Share with researchers, share with friends, keep completely private
 
-Areas where we are actively working in 2014
+## Areas where we are actively working in 2014
 
 **Custom Experiment definition**
 
