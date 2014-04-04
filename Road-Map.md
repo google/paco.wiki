@@ -1,6 +1,7 @@
 ### Paco's goal is to provide the most advanced, most useful behavioral science tools
 By enabling the creation and delivery of advanced behavioral science tools for researchers and individuals, we aim to speed the progress of behavioral science-based research and the discovery of field-vetted, theoretically-sound tools to help everyone understand daily experience better and hopefully improve quality of life.
 
+##Quick Feature Overview
 **What does that mean more concretely?**
 
 Paco should give researchers and individuals tools to easily build, deploy, and monitor experiments to study behavior and implement and evaluate behavior change theories.
