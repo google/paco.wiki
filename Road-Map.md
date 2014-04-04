@@ -63,6 +63,9 @@ We will streamline the website in a similar manner.
 We will redesign the experiment definition parts of the webapp.
 We will add new participant monitoring functions into the webapp, specifically, more break out of per-user data and response statistics.
 
+**Cleanup and reorganization of the way users Find Experiments**
+We will be adding tagging and full text search for experiments so that users can explore available experiments and make their experiments more easily findable by others. This is not a huge effort but has lots of UI implications.
+
 **Integration with more sensors for better triggering on Android**
 We currently integrate with the system services on Android to detect phone call determination and user presence and apps used. As well, we have a broadcast mechanism that allows us to receive events from other applications. We will be adding more of these sensor integrations both inside Paco and via auxiliary applications that allow touch point integration when it is not a feature that belongs inside Paco proper.
 
