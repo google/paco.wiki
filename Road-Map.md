@@ -1,22 +1,23 @@
 ### Paco's goal is to improve individuals' quality of life
-By enabling better creation of behavioral science-based tools for researchers and individuals, we hope to aid the progress of behavioral science and the discovery of research-vetted, theoretically-sound tools to help everyone understand and improve their own lives.
+By enabling the creation and delivery of advanced behavioral science tools for researchers and individuals, we aim to speed the progress of behavioral science-based research and the discovery of field-vetted, theoretically-sound tools to help everyone understand daily experience better and hopefully improve quality of life.
 
 **What does that mean more concretely?**
 
-Paco should give researchers and individuals tools to easily build experiments to study behavior and to implement and evaluate behavior change theories.
+Paco should give researchers and individuals tools to easily build, deploy, and monitor experiments to study behavior and implement and evaluate behavior change theories.
 
-* It should be easy to create experiments to collect behavior and to offer behavior change protocols. 
-* It should be easy to deploy and monitor these experiments.
+* It should be easy to create a wide range of experiments to collect behavior and to offer behavior change protocols. 
+* It should be easy to deploy and monitor these experiments as they are running.
 * It should be easy to pull the data out for analysis. 
+* Users should have informed consent and the ability to control if and how their data is shared.
 * It should be easy to analyze data across multiple experiments.
-* It should be easy to share data and experimental designs when appropriate and with permission to facilitate propagation of good experiments, replication of results, and in order to create meta-studies.
+* It should be easy to share data and experimental designs when appropriate and with permission in order to facilitate propagation of good experiments, replication of results, and creation of meta-studies.
 * It should be easy to compare behavioral theories and protocols to one another by virtue of a common definition and execution platform.
 * It should be easy to create visually exciting and nuanced behavioral experiments with a little programming ability.
 * It should allow those who want to participate in studies and those who want to conduct studies to easily find each other.
 
 
 ## Creation of Experiments
-Most experiments should require no programming, merely specification of the experimental definition. This definition should include:
+Most experiments should require no programming, merely specification of the experimental definition. This definition should include the following functions.
 
 **What data to collect**
 * first-person experiential data
@@ -27,7 +28,7 @@ Most experiments should require no programming, merely specification of the expe
 * event-based signaling, e.g., geo-fencing, activity on phone, changes in environment
 
 **How to collect it**
-* Active interrogation of user
+* Active notification of users to participate and active questions to the user
 * Passive sampling of sensors
 
 **What to do with the data**
@@ -35,14 +36,35 @@ Most experiments should require no programming, merely specification of the expe
 * Use to compute intervention protocol responses (adaptive or dynamic feedback)
 * Share with researchers, share with friends, keep completely private
 
+Areas where we are actively working in 2014
+
 **Custom Experiment definition**
 
-It is also necessary to break out of the predefined definition mechanisms and provide a more powerful means to define behavioral experiments. To this end, Paco provides the ability to define the collection and feedback parts of experiments as HTML, Javascript and CSS. A web programmer can easily use the Paco api to create new input forms and new output forms.
+It is also necessary to have a way to break out of the pre-defined experiment mechanisms to define more powerful behavioral experiments. To this end, Paco provides the ability to define the collection and feedback parts of experiments as HTML, Javascript and CSS. A web programmer can easily use the Paco api to create new input forms and new output forms. This quarter we are adding the default generated code to make it easier for users to do code by example and small modifications without having to override all parts of the experiment design. We will also be providing several example experiments that use custom rendering so that users can learn and copy our patterns. 
+
+This also requires some cleanup of the Paco javascript experiment api to be cleaner and more intuitive to use.
 
 In the future, the full experimental definition will be adaptable while running. This would include the signaling mechanisms as well as the items being collected and how feedback is displayed to the user.
 
 **More Expressive Signaling Mechanisms**
 
-We are in the midst of refactoring the design of experiment signaling to allow composite or compound schedules and triggers to data collection.
+We are in the midst of refactoring the design of experiment signaling to allow composite or compound schedules and triggers to data collection. This will make it possible to define designs that currently require multiple experiments. The most salient example is a design that uses a daily, experiential sample coupled with an end of day retrospective sample about the daily events. Currently, this must be defined as two experiments which requires more work on the participants' part. This work will make it possible to define one experiment with two different groups of inputs that have their own schedule.
 
-      
+The compound signaling allows multiple triggers to be defined to control how a user is prompted. For instance, an experiment may want to trigger when a user hangs up the phone or receives an SMS. This is two system events and currently requires two experiments. Instead, we will be able to specify that either signal triggers the user. Also, this allow us to set constraints on frequency of signaling for both types of events at once which is currently impossible.
+
+**iOS Feature Parity**
+The now-launched iOS version currently supports experiential sampling and fixed time experiments but not custom feedback, or custom rendering. It will also be included in the work on new features listed here.
+
+**UX Improvements**
+Based on User Experience Research studies of Paco and feedback from running experiments, we have identified several areas where the user interface for Paco needs to be improved. 
+We will streamline the first-time use model for recruited participants.
+Streamline the use model for repeat users actively in experiments.
+We will streamline the website in a similar manner.
+We will redesign the experiment definition parts of the webapp.
+We will add new participant monitoring functions into the webapp, specifically, more break out of per-user data and response statistics.
+
+**Integration with more sensors for better triggering on Android**
+We currently integrate with the system services on Android to detect phone call determination and user presence and apps used. As well, we have a broadcast mechanism that allows us to receive events from other applications. We will be adding more of these sensor integrations both inside Paco and via auxiliary applications that allow touch point integration when it is not a feature that belongs inside Paco proper.
+
+**Background polling*
+We will implement a background sampling mechanism that polls inputs and stores data locally so as to provide other useful inputs to experiments such as geo traces, app usage, motion detection, and audio sampling. This  will also supplant the current polling mechanism for process watching.
