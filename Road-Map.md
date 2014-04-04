@@ -73,3 +73,6 @@ We currently integrate with the system services on Android to detect phone call 
 
 **Background polling*
 We will implement a background sampling mechanism that polls inputs and stores data locally so as to provide other useful inputs to experiments such as geo traces, app usage, motion detection, and audio sampling. This  will also supplant the current polling mechanism for process watching.
+
+**Add payment flow**
+Investigate integrating Google Wallet and in-app purchases to facilitate research payment. The goal here is to just streamline the usage model so that it becomes easy for a researcher to convert the participation stats directly into incentive payouts for participants. 
