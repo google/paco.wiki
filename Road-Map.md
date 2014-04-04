@@ -16,7 +16,7 @@ Paco should give researchers and individuals tools to easily build, deploy, and 
 * It should allow those who want to participate in studies and those who want to conduct studies to easily find each other.
 
 
-## Creation of Experiments
+**Creation of Experiments**
 Most experiments should require no programming, merely specification of the experimental definition. This definition should include the following functions.
 
 **What data to collect**
