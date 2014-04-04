@@ -20,8 +20,8 @@ Paco should give researchers and individuals tools to easily build, deploy, and 
 * Most experiments should require no programming. The webapp should allow users to specify the experimental definition graphically. This definition should include the following functions.
 
   **What data to collect**
-    * first-person experiential data
-      * sensor data (accelerometry, location, photo, audio, video, barometry, temperature, light, humidity, noise)
+    * first-person self-reported experiential data
+    * sensor data (accelerometry, location, photo, audio, video, barometry, temperature, light, humidity, noise)
 
   **When to collect data**
     * time-based signaling, e.g., random, fixed, adaptive
