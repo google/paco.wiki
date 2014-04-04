@@ -16,10 +16,8 @@ Paco should give researchers and individuals tools to easily build, deploy, and 
 * It should be easy to create visually exciting and nuanced behavioral experiments with a little programming ability.
 * It should allow those who want to participate in studies and those who want to conduct studies to easily find each other.
 
-
-
-**Creation of Experiments**
-Most experiments should require no programming, merely specification of the experimental definition. This definition should include the following functions.
+**Experiments**
+* Most experiments should require no programming, merely specification of the experimental definition. This definition should include the following functions.
 
 **What data to collect**
 * first-person experiential data
@@ -28,6 +26,7 @@ Most experiments should require no programming, merely specification of the expe
 **When to collect data**
 * time-based signaling, e.g., random, fixed, adaptive
 * event-based signaling, e.g., geo-fencing, activity on phone, changes in environment
+* compound compositions of those two mechanisms
 
 **How to collect it**
 * Active notification of users to participate and active questions to the user
@@ -35,6 +34,7 @@ Most experiments should require no programming, merely specification of the expe
 
 **What to do with the data**
 * Process for later analysis
+* Provide participation statistics during experiments
 * Use to compute intervention protocol responses (adaptive or dynamic feedback)
 * Share with researchers, share with friends, keep completely private
 
