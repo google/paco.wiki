@@ -54,6 +54,8 @@ We are in the midst of refactoring the design of experiment signaling to allow c
 
 The compound signaling allows multiple triggers to be defined to control how a user is prompted. For instance, an experiment may want to trigger when a user hangs up the phone or receives an SMS. This is two system events and currently requires two experiments. Instead, we will be able to specify that either signal triggers the user. Also, this allow us to set constraints on frequency of signaling for both types of events at once which is currently impossible.
 
+Other minor features include adding geo-fencing triggering and iBeacon (or other ble or nfc device) triggering support.
+
 **iOS Feature Parity**
 The now-launched iOS version currently supports experiential sampling and fixed time experiments but not custom feedback, or custom rendering. It will also be included in the work on new features listed here.
 
