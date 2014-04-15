@@ -16,7 +16,7 @@ In order to help with this feedback, the javascript environment will have access
 </ol>
 </li>
 </ol><h2>Javascript API</h2>
-![js api layers](https://github.com/google/paco/blob/develop/wiki/javascript_api_layers.png)
+![js api layers](https://raw.githubusercontent.com/google/paco/develop/wiki/javascript_api_layers.png)
 
 The javascript API is layered downwards as in the image. At top are js apis available to the researcher, mostly they are in the <code>paco</code>namespace.<br/>
 Next, are the implementations in lower-level javascript of client versions of apis. This layer mxes with the next lowest layer which is the native bridge objects which provide access to client facilities like database storage, experiment definitions, email services and so on.
