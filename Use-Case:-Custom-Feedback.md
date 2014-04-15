@@ -91,7 +91,7 @@ window.env.additions - returns the feedback custom code string. This is used by 
 </pre>
 <h3>Email Access</h3>
 
-<b>Javascript api in default.js:</b><br>
+<b>Javascript api in default.js:</b><br/>
 
 <pre>
           function sendEmail(body, subject, tofield) {
@@ -110,7 +110,7 @@ window.env.additions - returns the feedback custom code string. This is used by 
 </pre>
 
 <h2>Rendering Custom Feedback in a Client Application</h2>
-Flow:<br>
+Flow:<br/>
 <ol>
 <li>User responds to experiment.</li>
 <li>User saves response.</li>
