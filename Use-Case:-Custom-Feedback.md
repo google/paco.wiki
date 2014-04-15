@@ -84,7 +84,7 @@ private class JavascriptExperimentLoader {
 
 <h3>Custom Feedback code definition access</h3>
 
-If you need access to the custom feedback code itself, it is available on the experiment definition or as a directly bound object.
+If you need access to the custom feedback code itself, it is available on the experiment definition or as a directly bound object.<br/>
 <b>javascript api:</b><br/>
 <pre>
 window.env.additions - returns the feedback custom code string. This is used by the default_feedback.html to render custom feedback.
@@ -94,7 +94,7 @@ window.env.additions - returns the feedback custom code string. This is used by 
 <b>Javascript api in default.js:</b><br/>
 
 <pre>
-          function sendEmail(body, subject, tofield) {
+      function sendEmail(body, subject, tofield) {
           window.email.sendEmail(body, subject, tofield);
       };
 </pre>
