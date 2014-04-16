@@ -10,6 +10,6 @@ All clients now pass an HTTP header, <code> pacoProtocol </code> specifying the 
 
 With a big upcoming change in the Experiment definition, we will be making greatly breaking changes and will require every client to upgrade to the new experiment definition schema. 
 
-Clients should recognize an error from the server containing a message that they are out of date, with the string value<code> "OUTDATED_PROTOCOL" </code>. This will either show up as the value of the <code>"error"</code> key int he json response object, or, it may be in an http bad request error response.
+Clients should recognize an error from the server containing a message that they are out of date, with the string value<code> "OUTDATED_PROTOCOL" </code>. This will either show up as the value of the <code>"error"</code> key in the json response object, or, it may be the value in an http bad request error response. TBD.
  
 The client should handle this error in whatever way is most appropriate, for example, by taking the user to upgrade their client.
