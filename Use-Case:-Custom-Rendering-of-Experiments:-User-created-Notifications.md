@@ -5,7 +5,7 @@ This api call allows the experimenter to create a reminder or message to a user 
 ### Setting a notification with a paco.createNotification call
 A programmer using custom rendering should have an api,
 
-`paco.createNotification("title", "detail", ring=false, buzz=false) `
+`paco.createNotification("title") `
 
 that they can call to communicate to the user. 
 If the user clicks on the notification, it should be dismissed and take the user to the experiment executor form.
