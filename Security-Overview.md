@@ -33,4 +33,8 @@ At any time a user can stop the experiment and stop this specific data collectio
 
 When a user has joined experiments the phone will try once a day to query the server in the background, if network is available, to see if its local version of the running experiments are up-to-date. If not, it will download the latest version of the experiment and update the signal schedules accordingly.
 
-No other data is sent to the Paco server. 
+No other data is sent to the Paco server.
+
+## iOS Permissions
+On iOS, which does not yet support event-contingent signaling or other types of experimental designs, we have only one permission, location access. It is requested at the moment that a user responds to an experiment they have joined that collects location as one of the responses.
+
