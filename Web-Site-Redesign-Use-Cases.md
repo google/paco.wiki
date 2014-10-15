@@ -13,6 +13,8 @@ In general, the menu based organization is maybe not the best design because we 
 
 Another problem is the split between Joined Experiments and Administered Experiments. There is not that much difference between the two views of experiments and it may be more confusing than useful. Perhaps instead it is better to manage the difference on one view when the user is an admin instead of or as well as a participant.
 
+Most importantly, the creation of experiments is challenging for users because of the number of options for creating Paco Experiment designs. We should make it easy to create simple experiments and possible to create complex experiments with minimal technical support.
+
 ## Easier Experiment Creation
 ### Contextual help items
 When a user is creating an experiment, it would be better to have a way to get help about each individual piece of configuration near that element on the screen instead of having to go to a separate help document. 
