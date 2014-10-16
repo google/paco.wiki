@@ -1,4 +1,4 @@
-(sub page of [Web site Redesign Use Cases](https://github.com/google/paco/wiki/Web-Site-Redesign-Use-Cases)
+(sub page of [Web site Redesign Use Cases](https://github.com/google/paco/wiki/Web-Site-Redesign-Use-Cases) )
 ## Easier Experiment Creation
 ### Cleaner organization of the experiment definition form
 Right now, the form scrolls quite a bit and has many sections. There will be more sections in the future (see Signal Groups case). If we can organize it better it might help researchers create experiments more easily and quickly. Basically, it has most of the elements in the order researchers want but there are a lot of elements and not all of them are mandatory.
