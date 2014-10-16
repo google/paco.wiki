@@ -15,6 +15,8 @@ Another problem is the split between Joined Experiments and Administered Experim
 
 Most importantly, the creation of experiments is challenging for users because of the number of options for creating Paco Experiment designs. We should make it easy to create simple experiments and possible to create complex experiments with minimal technical support.
 
+## Detailed Use Cases
+
 [Easier Experiment Creation Use Cases](https://github.com/google/paco/wiki/Web-Site-Redesign-Use-cases:-Easier-Experiment-Creation)
 
 [Easier Experiment Participation Monitoring Use Cases](https://github.com/google/paco/wiki/Web-Site-Redesign-Use-cases:-Easier-Experiment-Participation-Monitoring)
