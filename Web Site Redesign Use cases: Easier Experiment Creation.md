@@ -2,6 +2,9 @@
 ### Cleaner organization of the experiment definition form
 Right now, the form scrolls quite a bit and has many sections. There will be more sections in the future (see Signal Groups case). If we can organize it better it might help researchers create experiments more easily and quickly. Basically, it has most of the elements in the order researchers want but there are a lot of elements and not all of them are mandatory.
 
+### Cleaner Navigation from list of Experiments (Administered or Joined) to Editing an Experiment
+Right now, we hide the list of experiments when the user chooses "Create New Experiment", but, we leave the list on the side when they Edit an existing Experiment. The move from viewing a list of experiments to editing an experiment needs to make more sense and be cleaner. This includes the navigation when the user saves/updates an experiment or wants to cancel creation or editing of an experiment.
+
 ### Allow creation of Signal Groups (need a better name)
 A signal group is a combination of, &lt;Set of Questions, Signaling Mechanisms, Duration (Fixed length or OnGoing&gt;. Currently, creators can specify one set of Questions and one Signaling Mechanism and the duration of the whole experiment (either an ongoing experiment or a fixed duration with a start and end date). Creators would like to be able to specify multiple groups.
 
