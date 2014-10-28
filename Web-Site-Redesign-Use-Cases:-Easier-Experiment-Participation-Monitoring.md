@@ -22,6 +22,14 @@ When generating a CSV export, the user should get an intermediate step that lets
 ### Remove AnonCSV output button and AnonMap buttons
 Moved this functionality into the CSV export functions
 
+### View Data Report Cleanup & Pagination options
+The View Data html report is useful to show the researcher a quick html view of the data collected in an experiment, which is particularly nice for seeing the pictures inline with the other responses at a given sample event. Sometimes researchers want to download this page with the photos inline, other times they are just browsing, so we need an option to paginate results into 100 at a time or load the whole page at once. Maybe adjustable page size settings would accommodate this. 
+
+Also, currently the set of columns that are shown should be cleaned up. Having the experiment version, respondent id (maybe anonymizable), scheduledTime, responseTime, and each of the response variable columns. 
+
+It would be nice to have a header that shows the title and tells how many results in total their are as well as when the report was generated and for whom it was generated.
+
+
 ### Clean up/Redesign the set of command buttons under the experiment
 Right now we are accumulating a ton of commands for experiments, at least for administrators. This could be grouped or cleaned up in some way. Really we have reporting/monitoring, exporting, editing, deleting, and hiding. We need to add archiving as well. Purge and Hide need to be clarified. Purge is a hard db delete. Hide just makes it invisible to users so that they can't join it. 
 The reason we have these is because a researcher might decide to fully delete the experiment from the datastore. Any user's data will still exist but have no experiment definition to show the question text or experiment title. If the researcher has let it out in the wild and does not want to create this situation, they can just hide it instead.
