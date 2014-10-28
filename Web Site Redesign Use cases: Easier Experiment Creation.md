@@ -28,6 +28,9 @@ This list of joined or administered experiments can get long for prolific resear
 ### Allow specification of a rolling duration for an experiment
 Right now, a creator can specify that an experiment's duration is ongoing (for perpetuity) or a fixed duration starting on a date and ending on a later date. There should be a new option to specify that an experiment will run for two weeks from the join date. This allows for opportunistic signups with a bounded duration.
 
+### Allow specification of "Start" or "End" as the duration of a Question Group for an experiment
+Right now, a creator can specify that an experiment's duration is ongoing (for perpetuity) or a fixed duration starting on a date and ending on a later date. There should be a new option to specify that an question group will be asked once at the "Start" of the experiment (upon joining) or at the "End" after the other signal groups durations are over. Alternatively, an experiment creator can just pick a specific start date, ahead of the other question group's start date, for a pre-study group of questions, or similarly, a specific start date after the end date of all other question groups for a post-study group of questions. We only need a relative label like "Start" or "End" to accomodate this behavior with the "Rolling" type duration.
+
 ### Create optional setting to randomize display order of Questions in Signal Group
 There should be a setting, per set of questions, that allows the creator to specify that the questions will be randomized when shown to the user to respond.
 
