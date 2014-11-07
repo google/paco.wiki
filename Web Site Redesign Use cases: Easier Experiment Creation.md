@@ -47,3 +47,8 @@ When a user is creating an experiment, it would be better to have a way to get h
 This is so that researchers can jump to an experiment definition, or a monitoring page, and so that participants can jump to a form to fill out an experiment in the webapp.
 Right now it is a webapp in a page with no bookmarkable pages. 
 
+### Accommodate large participant groups in the "Publishing" list
+How to deal with adding hundreds of participants to the published list. The most common size will  probably be 20-100, but, 800-1000 will not be uncommon and conceivably there could be many more.
+
+### Custom Feedback Editing and Custom Rendering Editing Areas
+If the experimenter wants to have custom feedback we use the Ace.js embedded IDE to allow them to edit Javascript that would produce a different feedback page. This needs to fit in the experiment design screens but may have a lot of volume so should be collapsible. When editing is happening it should be big enough to edit 100 column program code and be resizable.
