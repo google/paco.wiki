@@ -57,3 +57,6 @@ If the experimenter wants to have custom feedback we use the Ace.js embedded IDE
 It should be possible to specify an independent organization name and contact email for an experiment so as to protect the creator's email address, identify the source of the experiment, and to facilitate communication between participants and the researcher.
 
 At some point, we will have to validate that experiment creators are truly the organization they say the are, but for now the fact that they are authenticated with a Google account will go a long way towards the honor system.
+
+### Option to Hide Data from Participant until experiment is over
+Researchers would like to prevent the user from seeing their data on the phone or the website while the experiment is running. This doesn't necessarily make sense for all experiments, e.g., Quantified Self. So, it should be an option at the experiment definition top-level to hdie the data. By default it should be unset.
