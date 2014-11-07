@@ -60,3 +60,6 @@ At some point, we will have to validate that experiment creators are truly the o
 
 ### Option to Hide Data from Participant until experiment is over
 Researchers would like to prevent the user from seeing their data on the phone or the website while the experiment is running. This doesn't necessarily make sense for all experiments, e.g., Quantified Self. So, it should be an option at the experiment definition top-level to hdie the data. By default it should be unset.
+
+### Paragraph Question Type
+Researchers would like a larger text area for capturing longer responses. This is simply a set of configuration options on an opentext item. The opentext item can optionally be shown as single line or multi-line. There should also be an option to set the maximum length accepted, e.g., 100 chars, 500 chars, or whatever.
