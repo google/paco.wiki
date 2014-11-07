@@ -52,3 +52,8 @@ How to deal with adding hundreds of participants to the published list. The most
 
 ### Custom Feedback Editing and Custom Rendering Editing Areas
 If the experimenter wants to have custom feedback we use the Ace.js embedded IDE to allow them to edit Javascript that would produce a different feedback page. This needs to fit in the experiment design screens but may have a lot of volume so should be collapsible. When editing is happening it should be big enough to edit 100 column program code and be resizable.
+
+### Publishing Organization Definition
+It should be possible to specify an independent organization name and contact email for an experiment so as to protect the creator's email address, identify the source of the experiment, and to facilitate communication between participants and the researcher.
+
+At some point, we will have to validate that experiment creators are truly the organization they say the are, but for now the fact that they are authenticated with a Google account will go a long way towards the honor system.
