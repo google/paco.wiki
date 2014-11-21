@@ -1,3 +1,4 @@
+<pre>
 For the actual code to be documented, it is currently checked into the repo under Paco/assets/custom_base.js. I have several experiments that we have run using this api. The api itself is a mix of responsibilities and is a bit uneven at this point. I have developed it with a bit of prediction about what it needs to do and the needs of these first experiments, so I expect it to change, perhaps drastically, with more use. 
 
 So, far it is organized into a couple of javascript modules:
@@ -89,3 +90,4 @@ If you are interested in how this all gets hooked up checkout the Paco Android c
 
 It builds the embedded webview, injects javascript-to-native bridge objects, and loads the custom_skeleton.html file from the assets folder. That html page loads js libraries and then calls runCustomExperiment.
 
+</pre>
