@@ -17,7 +17,9 @@ In order to pull the Paco sources from code.google.com you will need a source co
 Git might already be available if you have Xcode installed from the App Store (https://itunes.apple.com/en/app/xcode/id497799835), but can also be downloaded from the Git website (http://git-scm.com) if you prefer a more recent version.
 
 To verify if Git is available on your system, open Terminal and type:
-    git --version
+
+```git --version```
+
 This should return the version number of your current Git install.
 
 ### Android SDK
@@ -25,12 +27,13 @@ This should return the version number of your current Git install.
 #### Android SDK - Download and Unpack
 
 The Android SDK for Mac is available for download by clicking the 'Download the SDK - ADT Bundle for Mac' on the Android Developers website (http://developer.android.com/sdk), or by using the Terminal:
-```mkdir Paco
-cd Paco
-mkdir downloads
-cd downloads
-curl -O http://dl.google.com/android/adt/adt-bundle-mac-x86_64-20130219.zip
-cd ..
+
+```mkdir Paco  
+cd Paco  
+mkdir downloads  
+cd downloads  
+curl -O http://dl.google.com/android/adt/adt-bundle-mac-x86_64-20130219.zip  
+cd ..  
 unzip ./downloads/adt-bundle-mac-x86_64-20130219.zip```
 
 With the Android SDK downloaded and installed, we need to add its Tools directory to the PATH:
