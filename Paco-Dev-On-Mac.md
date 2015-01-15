@@ -22,21 +22,21 @@ This should return the version number of your current Git install.
 
 ### Android SDK
 
-### =Android SDK - Download and Unpack=
+#### Android SDK - Download and Unpack
 
 The Android SDK for Mac is available for download by clicking the 'Download the SDK - ADT Bundle for Mac' on the Android Developers website (http://developer.android.com/sdk), or by using the Terminal:
-    mkdir Paco
-    cd Paco
-    mkdir downloads
-    cd downloads
-    curl -O http://dl.google.com/android/adt/adt-bundle-mac-x86_64-20130219.zip
-    cd ..
-    unzip ./downloads/adt-bundle-mac-x86_64-20130219.zip
+```mkdir Paco
+cd Paco
+mkdir downloads
+cd downloads
+curl -O http://dl.google.com/android/adt/adt-bundle-mac-x86_64-20130219.zip
+cd ..
+unzip ./downloads/adt-bundle-mac-x86_64-20130219.zip```
 
 With the Android SDK downloaded and installed, we need to add its Tools directory to the PATH:
     export PATH=$PATH:/Users/jdoe/Paco/adt-bundle-mac-x86_64-20130219/sdk/tools/
 
-### =Android SDK - Installing extra Packages=
+#### Android SDK - Installing extra Packages
 
 By default the Android SDK will only include the latest Android version, but in order to build Paco we'll also need the Android 2.2 API 8 Packages. Moreover, since Paco requires a Google Account the Google APIs targets are necessary as well. We'll do all this by launching the Android SDK Manager:
     android sdk
@@ -46,7 +46,7 @@ Make sure these (extra) Packages are installed, by selecting them in the Android
 - Android 2.2 (API 8)/SDK Platform
 - Android 2.2 (API 8)/Google APIs
 
-### =Android SDK - Configuring Emulator=
+#### Android SDK - Configuring Emulator
 
 In order to test the Android Paco App we'll need to configure a Emulator (or use a external device).
 
@@ -71,7 +71,7 @@ By default the 'master' branch is pulled, though the latest development happens 
 
 ### Eclipse
 
-### =Eclipse - Create a Workspace=
+#### Eclipse - Create a Workspace
 
 The Android SDK ADT Bundle we downloaded earlier comes with Eclipse 3.8/4.2(Juno) pre-installed, so let's start with configuring a workspace for our projects:
 
@@ -79,7 +79,7 @@ The Android SDK ADT Bundle we downloaded earlier comes with Eclipse 3.8/4.2(Juno
     open adt-bundle-mac-x86_64-20130219/eclipse/Eclipse.app
 - Set the workspace to **/Users/jdoe/Paco/workspace**
 
-### =Eclipse - Load Plugins=
+#### Eclipse - Load Plugins
 
 Since the Paco !AppEngine Server requires the Google !AppEngine Tool and Eclipse plugin we need to install:
 
@@ -89,7 +89,7 @@ Since the Paco !AppEngine Server requires the Google !AppEngine Tool and Eclipse
 By following these steps (no need to add other packages of the !AppEngine SDK, they're in the Paco sources):
 https://developers.google.com/eclipse/docs/install-eclipse-4.2
 
-### =Eclipse - Link the SDKs=
+#### Eclipse - Link the SDKs
 
 After the reboot of Eclipse, we need to configure Eclipse to point at the local installations of GWT and !AppEngine:
 - In the Menu click 'ADT/Preferences'
@@ -160,16 +160,16 @@ And finally: load the Paco Android App projects:
 
 With the App in Eclipse, and the ability to run the Emulator you can now debug, deploy and run the Android App.
 
-### = Errors and Fixes =
+#### Errors and Fixes
 
 If the emulator continually crashes unexpectedly during runs and LogCat indicates that 'com.google.paco.shared.Outcome' could not be found:
 - Right click on the 'Paco' folder in the Package Explorer and choose 'Build Path' and then 'Configure Build Path.'
 - Select 'Java Build Path' in the left column of the popup window, and then choose the 'Order and Export' tab at the top.
 - Make sure that that 'Shared' folder is selected.  This will ensure that libraries and files from the Shared folder are imported into the Paco build.  While here, make sure that the four visible libraries and 'Android Dependencies' are also selected.
 
-## Paco !AppEngine Server
+## Paco AppEngine Server
 
-### Paco !AppEngine Server - Command-line
+### Paco AppEngine Server - Command-line
 
 Before running the steps below, make sure you've completed a first build (see ['Building the first time'](PacoDevOnMac#Building_the_first_time)) since the Paco !AppEngine Server relies on those Shared libraries.
 
@@ -186,11 +186,11 @@ For futher build and deployment options on the command-line type in the Paco-Ser
 To deploy the Paco !AppEngine Server to appengine.google.com, you will of course need to edit the war/WEB-INF/appengine-web.xml file to point it at your !AppEngine application identifier by editing the `<application>` tag. Then run
     ant -f antbuild.xml update
 
-### Paco !AppEngine Server - Eclipse
+### Paco AppEngine Server - Eclipse
 
 Make sure to first complete the [steps to configure Eclipse](PacoDevOnMac#Eclipse).
 
-Let's import our Paco !AppEngine Server project:
+Let's import our Paco AppEngine Server project:
 - In the Menu click 'File/Import'
 - In the 'Import' dialog click 'General/Existing Projects into Workspace'
 - Set the Root directory to the Paco-Server in the paco-git directory (/Users/tpennings/Project/Paco/paco-git/Paco-Server)
@@ -205,7 +205,7 @@ We also need to clean up the library links:
 - Choose 'Google Web Toolkit' and select 'Use Default SDK'
 - Finally remove all 27 build paths with a red cross next to them
 
-### = Errors and Fixes =
+####  Errors and Fixes
 
 If after running the server you are unable to log in (the server kicks you out):
 - Go to DBWhitelist.java in Paco-Server.
