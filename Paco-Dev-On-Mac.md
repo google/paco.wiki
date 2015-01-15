@@ -28,12 +28,13 @@ This should return the version number of your current Git install.
 
 The Android SDK for Mac is available for download by clicking the 'Download the SDK - ADT Bundle for Mac' on the Android Developers website (http://developer.android.com/sdk), or by using the Terminal:
 
-```mkdir Paco  
-cd Paco  
-mkdir downloads  
-cd downloads  
-curl -O http://dl.google.com/android/adt/adt-bundle-mac-x86_64-20130219.zip  
-cd ..  
+```text
+mkdir Paco
+cd Paco
+mkdir downloads
+cd downloads
+curl -O http://dl.google.com/android/adt/adt-bundle-mac-x86_64-20130219.zip
+cd ..
 unzip ./downloads/adt-bundle-mac-x86_64-20130219.zip```
 
 With the Android SDK downloaded and installed, we need to add its Tools directory to the PATH:
