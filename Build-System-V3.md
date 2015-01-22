@@ -14,7 +14,7 @@ Here are some features we need:
 * * Editing, building, debugging, dist packaging (optional) for Appengine Server
 * * Editing, building, debugging, dist packaging (optional) for iOS
 
-* Commandline build 
+* Commandline build
 * * Android app build, install
 * * * Android library projects for re-use (currently not used)
 * * AppEngine Java server
