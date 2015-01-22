@@ -10,9 +10,9 @@ gives pause for what could be better in the build system.
 Here are some features we need:
 
 * IDE support for ease of Java development and iOS development:
-* * Editing, building, debugging, dist packaging (optional) for Android
-* * Editing, building, debugging, dist packaging (optional) for Appengine Server
-* * Editing, building, debugging, dist packaging (optional) for iOS
+** Editing, building, debugging, dist packaging (optional) for Android
+** Editing, building, debugging, dist packaging (optional) for Appengine Server
+** Editing, building, debugging, dist packaging (optional) for iOS
 
 * Commandline build
 * * Android app build, install
