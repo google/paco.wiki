@@ -1,0 +1,31 @@
+The confluence of recent events, such as 
+
+* more developers contributing to Paco, 
+* Android moving to Android Studio (Intellij) and Gradle, 
+* clunky build that accreted along the way and has some technical debt, and 
+* the prospect of ditching GWT for Angular,
+
+gives pause for what could be better in the build system.
+
+Here are some features we need:
+
+* IDE support for ease of Java development and iOS development:
+* * Editing, building, debugging, dist packaging (optional) for Android
+* * Editing, building, debugging, dist packaging (optional) for Appengine Server
+* * Editing, building, debugging, dist packaging (optional) for iOS
+* Commandline build for complete build of all products and automated test runs against those products
+* * Android app
+* * * Android library projects for re-use (currently not used)
+* * AppEngine Java server
+* * * GWT modules pre-compilation
+* * * deployment module configuration and packaging
+* * * * ear bundles, war bundles, upload, rollback, etc..
+* * Shared libraries used by Android, Server and possibly other components
+* * iOS build
+* * Shared Javascript libraries and resources used by iOS, Android, AppEngine Server
+
+Other goals for the build system:
+* Easy to use (debugging gwt + appengine in particular)
+* Clean separation between the source repository and the build directories so that we do not get needless noise in the git reports (e.g. git status) due to untracked files created in the build.
+
+Future: IDE for ease of embedded development for integrating custom sensors and actuators (think AVR & TI mcu's)
