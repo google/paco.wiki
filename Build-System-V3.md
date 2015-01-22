@@ -14,11 +14,14 @@ Here are some features we need:
 * * Editing, building, debugging, dist packaging (optional) for Appengine Server
 * * Editing, building, debugging, dist packaging (optional) for iOS
 
-* Commandline build for complete building, running and debugging of all products and automated test runs against those products
-* * Android app
+* Commandline build 
+* * Android app build, install
 * * * Android library projects for re-use (currently not used)
 * * AppEngine Java server
+* * * Java build
 * * * GWT modules pre-compilation
+* * * run local server (with hot updates to speed interactive development)
+* * * debug local server (with hot updates to speed interactive development)
 * * * deployment module configuration and packaging
 * * * * ear bundles, war bundles, upload, rollback, etc..
 * * Shared libraries used by Android, Server and possibly other components
