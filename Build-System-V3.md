@@ -9,12 +9,12 @@ gives pause for what could be better in the build system.
 
 Here are some features we need:
 
-* IDE support for ease of Java development and iOS development:
-** Editing, building, debugging, dist packaging (optional) for Android
-** Editing, building, debugging, dist packaging (optional) for Appengine Server
-** Editing, building, debugging, dist packaging (optional) for iOS
+## IDE support for ease of Java development and iOS development
+* * Editing, building, debugging, dist packaging (optional) for Android
+* * Editing, building, debugging, dist packaging (optional) for Appengine Server
+* * Editing, building, debugging, dist packaging (optional) for iOS
 
-* Commandline build
+## Commandline build
 * * Android app build, install
 * * * Android library projects for re-use (currently not used)
 * * AppEngine Java server
@@ -28,9 +28,9 @@ Here are some features we need:
 * * iOS build
 * * Shared Javascript libraries and resources used by iOS, Android, AppEngine Server
 
-Other goals for the build system:
+## Other goals for the build system
 * Easy to use (debugging gwt + appengine in particular)
-* * runs locally by default
+* * build runs locally by default (if mvn then reconfigure to not check repos on build as default)
 * Clean separation between the source repository and the build directories so that we do not get needless noise in the git reports (e.g. git status) due to untracked files created in the build.
 
 Future: IDE for ease of embedded development for integrating custom sensors and actuators (think AVR & TI mcu's)
