@@ -13,7 +13,8 @@ Here are some features we need:
 * * Editing, building, debugging, dist packaging (optional) for Android
 * * Editing, building, debugging, dist packaging (optional) for Appengine Server
 * * Editing, building, debugging, dist packaging (optional) for iOS
-* Commandline build for complete build of all products and automated test runs against those products
+
+* Commandline build for complete building, running and debugging of all products and automated test runs against those products
 * * Android app
 * * * Android library projects for re-use (currently not used)
 * * AppEngine Java server
@@ -26,6 +27,7 @@ Here are some features we need:
 
 Other goals for the build system:
 * Easy to use (debugging gwt + appengine in particular)
+* * runs locally by default
 * Clean separation between the source repository and the build directories so that we do not get needless noise in the git reports (e.g. git status) due to untracked files created in the build.
 
 Future: IDE for ease of embedded development for integrating custom sensors and actuators (think AVR & TI mcu's)
