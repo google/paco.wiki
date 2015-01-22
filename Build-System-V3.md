@@ -11,7 +11,9 @@ Here are some features we need:
 
 ### IDE support for ease of Java development and iOS development
 * Editing, building, debugging, dist packaging (optional) for Android
-* Editing, building, debugging, dist packaging (optional) for Appengine Server
+* Editing, building, debugging, dist packaging (optional) for Appengine Java Server + GWT
+* Editing, building, debugging, dist packaging (optional) for Shared Java
+* Editing, building, debugging, dist packaging (optional) for Shared Javascript, css, etc..
 * Editing, building, debugging, dist packaging (optional) for iOS
 
 ### Commandline build
