@@ -28,6 +28,7 @@ Right now, a trigger moment can lead to a new datum with the trigger payload or 
 
 We need user interface to allow the researcher to specify the actions after a trigger. The options include
 * Create a Notification to respond to experiment
+    * Specifies delay, timeout, etc..
 * Log the Trigger
     * records the trigger time and ID and any payload it carries
 * Send a Notification Message to the user
