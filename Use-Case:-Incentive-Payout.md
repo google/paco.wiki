@@ -6,8 +6,8 @@ One idea is to put it a payment checkbox and payment amount on the right and add
 Participation Stats Report in Paco
 -------------------------------------
 select_all_checkbox
-person_name_1 | overall_participation | pay_checkbox | pay_amt_field_with_default_amt
-person_name_2 | overall_participation | pay_checkbox | pay_amt_field_with_default_amt
+person_name_1 | response_rate | pay_checkbox | default_amt_field
+person_name_2 | response_rate | pay_checkbox | default_amt_field
 ....
 -------------------------------------
 pay_selected_button
