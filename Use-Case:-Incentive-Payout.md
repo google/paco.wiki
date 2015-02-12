@@ -2,5 +2,6 @@ Goal: When an experiment is over, the researcher will want to pay those who have
 
 Most likely, this makes sense on the participation stats screen which shows the summary of payment for each participant.
 One idea is to put it a payment checkbox and payment amount on the right and add a pay button at the bottom. Also, it would be nice to select all.
-
+<pre>
 person_name  overall_participation_stats   pay_checkbox  pay_amt_field_with_default_amt_filled_in
+</pre>
