@@ -12,22 +12,23 @@ We are currently using the HambroPerks fork of j2objc because it already include
 
 The Hambroperks fork is here: https://github.com/hambroperks/j2objc.
 
-Clone it build it and put the dist directory in Shared directory with the name 'j2objc'. To be clearer the tree will look like
-paco
-|
---Paco-iOS
-|
--- Shared
-  |
-  -- j2objc
-    |
-    -- j2objc, etc..
-  |
-  __ j2objcprefixes.properties
-  |
-  -- src
-    |
-    -- com/pacoapp/paco/...
+Clone it build it and put the dist directory in Shared directory with the name 'j2objc'. To be clearer the tree will look like the following
+
+`paco`
+`|`
+`--Paco-iOS`
+`|`
+`-- Shared`
+  `|`
+  `-- j2objc`
+    `|`
+    `-- j2objc, etc..`
+  `|`
+  `__ j2objcprefixes.properties`
+  `|`
+  `-- src`
+    `|`
+    `-- com/pacoapp/paco/...`
   
 
 There is one test class now in the PacoTest folder of the iOS project that tests the generated classes. It is just a sanity check of some basic constructions. The Java src files are added to the XCode project as sources and the transpiled classes are added to the derived files directory with the other built files (Objective C, etc..).
