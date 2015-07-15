@@ -25,10 +25,15 @@ https://github.com/google/paco/blob/develop/Paco/src/com/pacoapp/paco/js/interpr
 The custom_base.js is used in the class
 [https://github.com/google/paco/blob/develop/Paco/src/com/pacoapp/paco/ui/ExperimentExecutorCustomRendering.java](https://github.com/google/paco/blob/develop/Paco/src/com/pacoapp/paco/ui/ExperimentExecutorCustomRendering.java)
 
+Look in the `renderWebView` method to see how it is set up.
+
 and in the class
 
 [https://github.com/google/paco/blob/develop/Paco/src/com/pacoapp/paco/ui/FeedbackActivity.java](https://github.com/google/paco/blob/develop/Paco/src/com/pacoapp/paco/ui/FeedbackActivity.java)
 
+Look in the `onCreate` method to see how it mostly does the same as `renderWebView` in the `ExperimentExecutor`.
+
+Basically, the interpreter own what is happening. These classes set up the interpreter and provide it with the necessary services.
 
 The javascript api uses base layers of javascript functions which are platform specific to get access to native services such as the database, the experiment definition, the notification tray, step sensors, and others. These base apis are provided by each platform as bridge objects that provide js callable functions that trigger native actions.
 
