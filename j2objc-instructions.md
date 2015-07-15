@@ -1,4 +1,4 @@
-# The hope is that with j2objc we can use the Java model objects in Shared/src/ to generate the Objective-C classes for the experiment definition and the generic algorithms for schedule generation and server communication.
+The hope is that with j2objc we can use the Java model objects in Shared/src/ to generate the Objective-C classes for the experiment definition and the generic algorithms for schedule generation and server communication.
 
 [j2objc.org](j2objc.org) is the home j2objc.
 
