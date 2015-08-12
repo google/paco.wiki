@@ -11,17 +11,17 @@ After over a year of experience building and helping build custom experiments us
 
 ##High Level work to be done
 
-1 Factor the javascript into better modules that are provided in separate files.
+1. Factor the javascript into better modules that are provided in separate files.
     This reduces redundancy, inconsistency and fits our heterogenous execution environments.
-1 Document the new organization and new interfaces
-1 Make the interfaces asynchronous
-1 Inject this new javascript library into the execution environments: Android, iOS, Web. Since it will have a new namespace, paco2, it will allow backward compatibility for old experiments using these custom apis.
-1 Document the interfaces as we go along.
+2. Document the new organization and new interfaces
+3. Make the interfaces asynchronous
+4. Inject this new javascript library into the execution environments: Android, iOS, Web. Since it will have a new namespace, paco2, it will allow backward compatibility for old experiments using these custom apis.
+5. Document the interfaces as we go along.
 
 ##File asset organization (bare minimum refactor)
-1 Create a paco_core.js which contains all the headless apis
-2 Create a paco_render.js which contains all the UX related apis
-3 Create a paco_util.js which contains handy, but, not core apis, e.g., time manipulation, string manipulation, json preparation apis as necessary.
+1. Create a paco_core.js which contains all the headless apis
+2. Create a paco_render.js which contains all the UX related apis
+3. Create a paco_util.js which contains handy, but, not core apis, e.g., time manipulation, string manipulation, json preparation apis as necessary.
 
 ##Module organization within paco_core.js
 
