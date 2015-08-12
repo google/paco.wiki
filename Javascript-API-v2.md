@@ -3,11 +3,11 @@ This page documents the work plan for upgrading the Paco Javascript api to be mo
 After over a year of experience building and helping build custom experiments using Javascript in Paco, and having had real world time with the features to execute script actions we realize that there are problems in the api.
 
 ## Problems
-1 It is not organized well
-1 It has redundancies and inconsistencies across embedded webview and headless interpretered execution environments that should be refactored.
-1 It is currently synchronous-only. This works OK for Android but does not work well for iOS or the web. We need to add async(callback) apis to work well across platforms.
-1 It is not documented at the api level or at the architecture level.
-1 It should be debuggable and previewable in the web ui for testing and debugging without going to the phone. This should include using standard web debug tools like the Chrome/Firefox/Safari debug tools. Also, it should allow easy creation of test data objects.
+1It is not organized well
+1It has redundancies and inconsistencies across embedded webview and headless interpretered execution environments that should be refactored.
+1It is currently synchronous-only. This works OK for Android but does not work well for iOS or the web. We need to add async(callback) apis to work well across platforms.
+1It is not documented at the api level or at the architecture level.
+1It should be debuggable and previewable in the web ui for testing and debugging without going to the phone. This should include using standard web debug tools like the Chrome/Firefox/Safari debug tools. Also, it should allow easy creation of test data objects.
 
 ##High Level work to be done
 
