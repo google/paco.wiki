@@ -30,4 +30,5 @@ We have established a milestone to track items in this project.
 * We need to set up some batch jobs that run weekly for some stats and for generating reports.
 * We need to host a dashboard somewhere to share with all stakeholders.
 
-
+# What about up til now?
+Let's do logs analysis where possible to answer these questions
