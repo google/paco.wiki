@@ -9,7 +9,12 @@ After over a year of experience building and helping build custom experiments us
 4. It is not documented at the api level or at the architecture level.
 5. It should be debuggable and previewable in the web ui for testing and debugging without going to the phone. This should include using standard web debug tools like the Chrome/Firefox/Safari debug tools. Also, it should allow easy creation of test data objects.
 
+
+
 ##High Level work to be done
+
+(Issue Tracker for bugs/features: https://github.com/google/paco/milestones/Javascript%20Api%20v2)
+
 
 1. Factor the javascript into better modules that are provided in separate files.
     This reduces redundancy, inconsistency and fits our heterogenous execution environments.
@@ -37,6 +42,8 @@ After over a year of experience building and helping build custom experiments us
 Because Paco's js services are on multiple platforms, they are layered to isolate experiment-level functions from platform specific implementations of those functions.
 
 Additionally, there are bridge objects into the various execution environments (Android, iOS) that need documentation as they do not have any higher level js api in the current files. We should add apis at the experiment-layer for these as well.
+
+
 
 
 
