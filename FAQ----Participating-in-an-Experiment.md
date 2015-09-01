@@ -27,6 +27,8 @@ If they are not online, then the reports will not get uploaded so you will have 
 
 If there is no schedule, you can try to get the phone to regenerate it by having the user tap the menu next to the experiment and then tap 'Edit Schedule'. Then have the user edit one of the schedules. This will cause Paco to regenerate the ESM schedule.
 
+5) How long is your timeout for the notifications? While 15 minutes is standard for ESM, if the participant is not aware of this, they may not have enough time to respond. Let them know up front how long they have to respond. Or, if your research question (what you are trying to study) is amenable, then lengthen the timeout duration on the Action section of the trigger.
+
 ### Paco just notified me repeatedly in rapid succession.
 There is a known issue with 4g/LTE towers being deployed with incorrect timezone settings. This is at least true in the United States. Paco observes timezone changes in order to make sure that the schedule works correctly as participants travel around. We don't want to signal them in the middle of the night during their travels. 
 
