@@ -9,7 +9,7 @@ This FAQ addresses common issues in running a study with participants.
 
 4) Make sure that the experiment is marked Published on the Admin tab of the experiment on the server.  Only admins can see unpublished experiments.
 
-### The participant reports that they cannot see the experiments in the Experiment Hub(Android)/Find Public Experiments (iOS)
+### The participant reports that they cannot see the experiments in the Experiment Hub(Android) or Find Public Experiments (iOS)
 1) Make sure that the experiment is published in the Admin tab of the experiment on the server.
 
 2) Make sure that the user has internet access. Have them visit https://www.pacoapp.com/ on their mobile browser.
@@ -32,7 +32,7 @@ There is a known issue with 4g/LTE towers being deployed with incorrect timezone
 
 **Workaround**
 
-We have to wait for the carriers to fix their towers, but, in the meantime, we can prevent this by on Android with the following steps:
+We have to wait for the carriers to fix their towers, but, in the meantime, we can prevent this on Android with the following steps:
  
 1. Go to the Settings App
 2. Open Date and Time
