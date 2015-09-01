@@ -38,3 +38,6 @@ We have to wait for the carriers to fix their towers, but, in the meantime, we c
 2. Open Date and Time
 3. Disable Network Sync of Timezone.
 
+
+### None of this helped!
+Please email the [Paco-users](mailto:paco-users@googlegroups.com) mailing list and someone will try to help figure out the problem.
