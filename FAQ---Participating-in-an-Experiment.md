@@ -1,0 +1,38 @@
+This FAQ addresses common issues in running a study with participants.
+
+### The participant reports that they cannot see the experiments in My Experiment Invitations (Android) or Find My Experiments (iOS)
+1) Make sure that the participant is logged into Paco with the same **Google email account** that is in the published list of the experiment on the Admin screen. This is the most frequent problem.
+
+2) Make sure that the user has internet access. Have them visit https://www.pacoapp.com/ on their mobile browser.
+
+3) Make sure that the experiment has not ended. If all groups are fixed duration make sure that the end date has not passed. Participants will not see experiments that have ended.
+
+4) Is the experiment published? Only admins can see unpublished experiments.
+
+### I cannot see the experiments in the Experiment Hub(Android)/Find Public Experiments (iOS)
+Make sure that the user has internet access. Have them visit https://www.pacoapp.com/ on their mobile browser.
+
+### The participant reports that they are not getting signaled
+1) Have they joined the experiment? They should see it on the main screen of Paco. You should see a joined event in the Stats link for the experiment on the server.
+
+2) Is the experiment fixed duration and has the end date for all groups passed? This means the experiment is over and will not schedule anymore.
+
+3) The user may not have heard the signal. Look at the Stats link for the experiment on the server. Is it showing missed reports for the participant? If so, this means they are getting signaled but are not responding. Perhaps their ringer is off. Have them check the ringer.
+
+If they are not online, then the reports will not get uploaded so you will have to get the user to check that they have network access. Paco should start uploading events any time the user has network access. Once the events are uploaded, you can verify that the data contains missed signals.
+
+4) If none of the above works, and it is an ESM study, you can check, on Android, what schedule the phone things it is following. In the Paco app (Android-only), tap on the Upper right menu from the main screen. Tap Settings. Tap 'Debug ESM' this will show what schedule the phone has generated. 
+
+If there is no schedule, you can try to get the phone to regenerate it by having the user tap the menu next to the experiment and then tap 'Edit Schedule'. Then have the user edit one of the schedules. This will cause Paco to regenerate the ESM schedule.
+
+### Paco just notified me repeatedly in rapid succession.
+There is a known issue with 4g/LTE towers being deployed with incorrect timezone settings. This is at least true in the United States. Paco observes timezone changes in order to make sure that the schedule works correctly as participants travel around. We don't want to signal them in the middle of the night during their travels. 
+
+**Workaround**
+
+We have to wait for the carriers to fix their towers, but, in the meantime, we can prevent this by on Android with the following steps:
+ 
+1. Go to the Settings App
+2. Open Date and Time
+3. Disable Network Sync of Timezone.
+
