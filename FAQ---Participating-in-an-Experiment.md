@@ -5,12 +5,13 @@ This FAQ addresses common issues in running a study with participants.
 
 2) Make sure that the user has internet access. Have them visit https://www.pacoapp.com/ on their mobile browser.
 
-3) Make sure that the experiment has not ended. If all groups are fixed duration make sure that the end date has not passed. Participants will not see experiments that have ended.
+3) Make sure that the experiment has not ended. If all groups are fixed duration make sure that the end dates have not all passed. Participants will not see experiments that have ended.
 
-4) Is the experiment published? Only admins can see unpublished experiments.
+4) Make sure that the experiment is marked Published on the Admin tab of the experiment on the server.  Only admins can see unpublished experiments.
 
-### I cannot see the experiments in the Experiment Hub(Android)/Find Public Experiments (iOS)
-Make sure that the user has internet access. Have them visit https://www.pacoapp.com/ on their mobile browser.
+### The participant reports that they cannot see the experiments in the Experiment Hub(Android)/Find Public Experiments (iOS)
+1) Make sure that the experiment is published in the Admin tab of the experiment on the server.
+2) Make sure that the user has internet access. Have them visit https://www.pacoapp.com/ on their mobile browser.
 
 ### The participant reports that they are not getting signaled
 1) Have they joined the experiment? They should see it on the main screen of Paco. You should see a joined event in the Stats link for the experiment on the server.
