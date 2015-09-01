@@ -11,6 +11,7 @@ This FAQ addresses common issues in running a study with participants.
 
 ### The participant reports that they cannot see the experiments in the Experiment Hub(Android)/Find Public Experiments (iOS)
 1) Make sure that the experiment is published in the Admin tab of the experiment on the server.
+
 2) Make sure that the user has internet access. Have them visit https://www.pacoapp.com/ on their mobile browser.
 
 ### The participant reports that they are not getting signaled
