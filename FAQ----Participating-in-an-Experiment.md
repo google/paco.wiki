@@ -41,5 +41,8 @@ We have to wait for the carriers to fix their towers, but, in the meantime, we c
 3. Disable Network Sync of Timezone.
 
 
-### None of this helped!
+### The participant cannot find Paco in the Play/App store
+Make sure that the participant's operating system is recent enough. Currently, we support iOS 8+ and Android 3+
+
+### None of this helped! What else can I do?
 Please email the [Paco-users](mailto:paco-users@googlegroups.com) mailing list and someone will try to help figure out the problem.
