@@ -1,0 +1,1 @@
+Here is a diagram of the Android ui classes and flows.
