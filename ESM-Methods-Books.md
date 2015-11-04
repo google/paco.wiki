@@ -2,7 +2,7 @@ Here are the books that we have read to understand how to build Paco's ESM funct
 
 * Hektner, J., Schmidt, J. A., and Csikszentmihalyi, M. Experience Sampling Method: Measuring the Quality of Everyday Life, Sage, 2007. 
 
-*  Matthias R. Mehl, and Tamlin S. Conner (Eds.), Handbook of research methods for studying daily life, Guilford Press, 2012.
+*  Matthias R. Mehl, and Tamlin S. Conner (Eds.), Handbook of Research Methods for Studying Daily Life, Guilford Press, 2012.
 
 * A. Stone, S. Shiffman, A. A. Atienza & L. Nebeling (Eds.), The Science of Real-Time Data Capture: Self-Report in Health Research, Oxford University Press, 2007.
 
