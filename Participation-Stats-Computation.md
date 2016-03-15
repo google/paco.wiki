@@ -52,3 +52,5 @@ This failed because events in multiple parallel queue jobs would need to update 
 
 # Solution using mapreduce library
 The ultimate method we chose to was to incorporate the external mapreduce+pipeline libraries that work over the task queues. This allowed us to build a sharded event table query to produce the keys for each stat tuple {experimentId, experimentGroup, date, who} and then reduce that into an individual stat in one reducer which then emitted rows to the response_stats table. This worked well and ran in under 8 minutes.
+
+![Map Reduce Job diagram](https://raw.githubusercontent.com/google/paco/develop/wiki/EventStatMR.png)
