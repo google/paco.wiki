@@ -26,6 +26,11 @@ We would either run out of memory or run out of time on large data sets.
 
 Our solution was to keep a running partial-stats entity, response_stats, that updates stats on a given individual, in a given experiment, for a given survey, on a given date. This allows us to easily answer all 6 queries with a quick scan of the table possibly with a reduction step that groups events into days or overall totals.
 
+![Participant Class Model](https://github.com/google/paco/blob/develop/wiki/ParticipantStatsObjectModel.png)
+
+Above is a diagram of the new classes involved in the statistics.
+
+Below is a diagram of how they are used in the system to update statistics when events are posted and queried when stats are requested.
 
 
 # Back calculation for existing events
