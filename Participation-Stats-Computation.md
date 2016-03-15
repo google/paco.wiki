@@ -33,11 +33,19 @@ Our solution was to keep a running partial-stats entity, response_stats, that up
 
 Above is a diagram of the new classes involved in the statistics.
 
+The `ResponseStat` represents the accumulated statistics for `scheduledResponses`, `missedResponses` and `selfReportResponses` for a particular person `(who)`, on a particular `Date`, for a particular `ExperimentGroup` in a particular `Experiment`.
+
+The `ParticipationStatsService` is the frontend for the entity store for the response stats. It sends queries and updates to the `ExperimentWhoDateResponseStatEntityManager` which talks directly to the data store. For some queries, the `ParticipationStatsService` uses the `ResponseStatSummarizer` to produce aggregate `ResponseStat` objects, e.g., Total Experiment stats.
+
 Below is a diagram of how they are used in the system to update statistics when events are posted and queried when stats are requested.
 
 ![](https://github.com/google/paco/blob/develop/wiki/responseStatsUsage.png)
 
 [Click for larger version](https://raw.githubusercontent.com/google/paco/develop/wiki/responseStatsUsage.png)
+
+Whenever a client posts a new `Event` (set of responses) through the `EventServlet`, the `EventRetriever` object persists to the data store and updates the `ResponseStats` through the `ParticipationStatsService`.
+
+Correspondingly, when the `ParticipationStatsServlet` gets a request, it forwards it the `ParticipationStatsService` to fulfill that request with one or more `ResponseStat` objects.
 
 # Back calculation for existing events
 
