@@ -32,7 +32,7 @@ Above is a diagram of the new classes involved in the statistics.
 
 Below is a diagram of how they are used in the system to update statistics when events are posted and queried when stats are requested.
 
-![](https://github.com/google/paco/blob/develop/wiki/responseStatsUsage.png)
+[Click for larger version](https://github.com/google/paco/blob/develop/wiki/responseStatsUsage.png)
 
 # Back calculation for existing events
 
