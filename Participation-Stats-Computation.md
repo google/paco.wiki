@@ -3,7 +3,7 @@ As Paco has offered the ability to collect ever larger amounts of data, particul
 
 This document lays out our new design which is scaling nicely in production.
 
-# Previous Design
+## Previous Design
 The previous design used an AppEngine's backend module to compute the work in a background thread by iterating over the Event rows to compute stats. This was OK for small-medium data sets but not acceptable for large data sets and for more refined participation statistics,e.g., individual participant stats by date. The individual participant stats were actually not computable due to the limits on range queries in AppEngine. 
 
 # Queries that need to be supported
@@ -16,7 +16,7 @@ Each of the queries also need to be filterable by Experiment Group so that indiv
 
 These queries are useful to help a researcher understand how a study is going and if any participants are not responding and need to be contacted. Also, this data can guide incentive payout based on participation.
 
-# Attempts that did not work
+## Attempts that did not work
 1. Sharded counters updated online
 It was not possible to create sharded counters that could answer all queries without a lot of tedious, prone work.
 1. Looping over events table with queries of various sizes
@@ -42,7 +42,7 @@ Below is a diagram of how they are used in the system to update statistics when 
 
 Additionally, we had to compute the statistics for the existing 2.2M rows. We tried several different methods but everything was either memory or time prohibitive.
 
-# Failed attempts to compute stats for existing events
+## Failed attempts to compute stats for existing events
 1. Bulk data download, processing and bulk upload
 This was going to take on the order of 5 days at the rate of download of the bulk data tool
 1. Looping in a backend module, background thread
