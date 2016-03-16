@@ -47,6 +47,11 @@ Whenever a client posts a new `Event` (set of responses) through the `EventServl
 
 Correspondingly, when the `ParticipationStatsServlet` gets a request, it forwards it the `ParticipationStatsService` to fulfill that request with one or more `ResponseStat` objects.
 
+### New, local-time storage and querying
+Another problem that we had to solve was the fact that Appengine only stores data in UTC time. This is a problem we have solved before by also storing the timezone so that we could reconstruct a timezone-appropriate object when retrieving events. For participation stats we had another problem now that we are running experiments all over the world, querying to see response rates relative to the participant's timezone. For example, their Saturday might be our Friday if they are ahead of the international date line. We need to monitor their responses tomorrow, today. When querying we don't want to compute stats relative to days in our timezone but rather theirs. 
+
+The calculation was not really feasible using a stored utc time and a separate stored timezone id. So, for the participant stats, all times for dates are stored in local time with a utc offset. Therefore, any query of a given date will query that date against the local timezone of the participant not the observer issuing the report. This solved the problem even though technically it is storing dates in the wrong timezone.
+
 # Back calculation for existing events
 
 Additionally, we had to compute the statistics for the existing 2.2M rows. We tried several different methods but everything was either memory or time prohibitive.
