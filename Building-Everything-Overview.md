@@ -21,6 +21,9 @@ The Android piece of Paco depends on there being an android-sdk on your path. So
 
 Next, ant needs a file, local.properties, that points to that sdk. Create one of those in the Paco and PacoAndroidLib, and PacoTest directories and everything should be able to build.
 
+Example:
+`sdk.dir=/Users/bobevans/android-sdks`
+
 ### Build from the Root Directory
 
 From the root directory, paco, run
