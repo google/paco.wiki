@@ -28,27 +28,16 @@ The file names all have a suffix in the name part  that codes to the language co
 - [eula_fi](http://code.google.com/p/paco/source/browse/Paco/res/raw/eula_fi?name=develop) - The End User license agreement
 
 ### Web app (Server) Strings Files
-
-- [MyConstants_fi.properties](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/MyConstants_fi.properties?name=develop) - Static key/value pairs of strings used in rendering the web app
-- [MyMessages_fi.properties](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/MyMessages_fi.properties?name=develop) - Dynamic key/value pairs of strings used in rendering the web app. These  are strings that may have programmatic (variable) values inside the translated text
+- AngularJS to be done - [AngularJs doc](https://docs.angularjs.org/guide/i18n)
 - [index2_fi.html](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/index2_fi.html?name=develop) - The home page on the server when not logged in
-- [helptext_fi.html](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/helptext_fi.html?name=develop)  - The web app User's Guide
-- [PacoEvetserver.gwt.xml](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/PacoEventserver.gwt.xml?name=develop) **GWT module config** - Be sure to add the new language mapping into the  file using the GWT notation:
-    <extend-property name="locale" values="fi"/>  
-
 
 ### Types of Files
 
 - **Text files** (help_fi.html, welcome_paco_fi.html, eula_fi, index2_fi.html, and helptext_fi.html) can be translated completely.
 
-- **Strings lookup files** These come in two types: properties files (MyConstants_fi.properties, MyMessages_fi.properties) and xml files (strings.xml). String lookup files are set up as key and value pairs where the key stays in English because that is what the programs use to look up the proper language value for a given piece of text in the app.
+- **Strings lookup files** These are the Android xml files (strings.xml). String lookup files are set up as key and value pairs where the key stays in English because that is what the programs use to look up the proper language value for a given piece of text in the app.
 
 ### String Lookup File Method of Translation
-
-**Property File Example** - In the properties files, one would find the pair: 
-       welcomeText=Welcome to Paco 
-For Finnish, it would become, 
-       welcomeText=Tervetuloa Paco
 
 
 **XML File Example** -In the strings.xml file, the format is a little different that the properties files. It is what is called xml. Here is how it works:
@@ -69,10 +58,10 @@ I hope this introduction to translation helps. We are happy to work with you on 
 
 ### Third Party Framework Localization Resources
 
-For more information about how to translate strings for Android and for GWT (our web app framework), please see the following resources. They describe more complex topics like strings with embedded variable values that are produced programmatically and other formatting concerns.
+For more information about how to translate strings for Android and for AngularJs (our web app framework), please see the following resources. They describe more complex topics like strings with embedded variable values that are produced programmatically and other formatting concerns.
 
   *[Android Localization](http://developer.android.com/guide/topics/resources/localization.html)
-  *[GWT Localization](https://developers.google.com/web-toolkit/doc/latest/DevGuideI18n) 
+  *[AngularJS Localization](https://docs.angularjs.org/guide/i18n) 
 
 ----
 
