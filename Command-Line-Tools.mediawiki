@@ -7,7 +7,7 @@ You can also retrieve experiments from a PacoServer via http.
 
 # Details
 
-_These examples use [curl](http://curl.haxx.se/)._
+These examples use [curl](http://curl.haxx.se/).
 
 First you need to establish an oauth cookie to Appengine via Google's OAuth2 interface.
 
@@ -74,7 +74,7 @@ Make the script executable, chmod 700, then run it,
 That should set up a private file with your auth credentials. Now you can retrieve event data from Paco -- unless your token expires, in which case, re-run this script.
 
 
-### Retrieving Events
+Retrieving Events
 
 getpaco.sh
 <pre><code>
