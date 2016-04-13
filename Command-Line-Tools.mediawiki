@@ -78,6 +78,13 @@ That should set up a private file with your auth credentials. Now you can retrie
 Retrieving Events
 
 getpaco.sh
+This script expects that you have setup environment variables for the client_id and the client_secret. You could also just paste them in directly instead.
+
+If you want to set them on the commandline do the following
+<pre>
+%> export client_id=a1b2c3.apps.googleusercontent.com
+%> export client_secret=abcdefghh12354
+</pre>
 <pre>
 #/bin/bash
 
@@ -146,4 +153,3 @@ Run this command and follow the prompts.
 %> output.csv
 
 </pre>
-
