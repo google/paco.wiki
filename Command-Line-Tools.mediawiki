@@ -1,11 +1,11 @@
 Description of talking to Paco server using Curl
 
-# Introduction
+Introduction
 
 You can both retrieve and post events to a PacoServer via http.
 You can also retrieve experiments from a PacoServer via http.
 
-# Details
+Details
 
 These examples use [curl](http://curl.haxx.se/).
 
