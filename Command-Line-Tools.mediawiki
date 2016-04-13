@@ -1,11 +1,11 @@
 Description of talking to Paco server using Curl
 
-### Introduction
+Introduction
 
 You can both retrieve and post events to a PacoServer via http.
 You can also retrieve experiments from a PacoServer via http.
 
-### Details
+Details
 
 These examples use [curl](http://curl.haxx.se/).
 
@@ -15,9 +15,9 @@ Here is a script that can establish an OAuth2 cookie.
 
 To use it you must first go to the Google developer console and generate a cliendId and secret. Follow the instructions at [https://developers.google.com/identity/protocols/OAuth2InstalledApp](https://developers.google.com/identity/protocols/OAuth2InstalledApp)
 
-### set_oauth.sh
+set_oauth.sh
 
-<code>
+<pre>
 #!/bin/sh
 
 # using instructions from
@@ -52,10 +52,10 @@ echo "refresh token: $refresh_token"
 echo $refresh_token > ~/.qs_paco
 chmod 600 ~/.qs_paco
 
-echo "tried to save refresh token in ~/.qs_paco. Now you should be able to run one of the Paco cmdline scripts"</code>
+echo "tried to save refresh token in ~/.qs_paco. Now you should be able to run one of the Paco cmdline scripts"</pre>
 
 Make the script executable, chmod 700, then run it,
-<code>
+<pre>
     %> ./set_oauth.sh
     
 => enter client id from Google developer console
@@ -70,16 +70,16 @@ Make the script executable, chmod 700, then run it,
 => enter client secret from Google Developer console
 %> client_secret=abcdefgh
 
-</code>
+</pre>
 
 That should set up a private file with your auth credentials. Now you can retrieve event data from Paco -- unless your token expires, in which case, re-run this script.
 
 
-### Retrieving Events
+Retrieving Events
 
-### getpaco.sh
-<pre><code>
-   #/bin/bash
+getpaco.sh
+<pre>
+#/bin/bash
 
 # be sure to generate a stored refresh token by running set_oauth.sh first (should only need it once unless you revoke the token)
 
@@ -129,9 +129,11 @@ fi
 
 echo "$result" > $outfile
     
-</pre></code>
+</pre>
+
 Run this command and follow the prompts.
-<pre><code>
+
+<pre>
 %> ./getpaco.sh 
 
 => enter experimentId (from definition page on server)
@@ -143,5 +145,5 @@ Run this command and follow the prompts.
 => output file name
 %> output.csv
 
-</pre></code>
+</pre>
 
