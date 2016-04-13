@@ -1,22 +1,23 @@
 Description of talking to Paco server using Curl
 
-Introduction
+### Introduction
 
 You can both retrieve and post events to a PacoServer via http.
 You can also retrieve experiments from a PacoServer via http.
 
-Details
+### Details
 
 These examples use [curl](http://curl.haxx.se/).
 
 First you need to establish an oauth cookie to Appengine via Google's OAuth2 interface.
 
 Here is a script that can establish an OAuth2 cookie.
+
 To use it you must first go to the Google developer console and generate a cliendId and secret. Follow the instructions at [https://developers.google.com/identity/protocols/OAuth2InstalledApp](https://developers.google.com/identity/protocols/OAuth2InstalledApp)
 
-set_oauth.sh
+### set_oauth.sh
 
-<pre><code>
+<code>
 #!/bin/sh
 
 # using instructions from
@@ -51,10 +52,10 @@ echo "refresh token: $refresh_token"
 echo $refresh_token > ~/.qs_paco
 chmod 600 ~/.qs_paco
 
-echo "tried to save refresh token in ~/.qs_paco. Now you should be able to run one of the Paco cmdline scripts"</pre></code>
+echo "tried to save refresh token in ~/.qs_paco. Now you should be able to run one of the Paco cmdline scripts"</code>
 
 Make the script executable, chmod 700, then run it,
-<pre><code>
+<code>
     %> ./set_oauth.sh
     
 => enter client id from Google developer console
@@ -69,14 +70,14 @@ Make the script executable, chmod 700, then run it,
 => enter client secret from Google Developer console
 %> client_secret=abcdefgh
 
-</pre></code>
+</code>
 
 That should set up a private file with your auth credentials. Now you can retrieve event data from Paco -- unless your token expires, in which case, re-run this script.
 
 
-Retrieving Events
+### Retrieving Events
 
-getpaco.sh
+### getpaco.sh
 <pre><code>
    #/bin/bash
 
