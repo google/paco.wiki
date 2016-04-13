@@ -1,4 +1,4 @@
-_Description of talking to Paco server using Curl_
+Description of talking to Paco server using Curl
 
 # Introduction
 
