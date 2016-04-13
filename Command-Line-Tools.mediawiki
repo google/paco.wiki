@@ -75,9 +75,9 @@ Make the script executable, chmod 700, then run it,
 That should set up a private file with your auth credentials. Now you can retrieve event data from Paco -- unless your token expires, in which case, re-run this script.
 
 
-Retrieving Events
+Retrieving Events  https://github.com/google/paco/blob/develop/Paco-Server/scripts/getpaco_qs.sh
 
-getpaco.sh
+getpaco_qs.sh
 This script expects that you have setup environment variables for the client_id and the client_secret. You could also just paste them in directly instead.
 
 If you want to set them on the commandline do the following
