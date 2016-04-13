@@ -14,7 +14,7 @@ First you need to establish an oauth cookie to Appengine via Google's OAuth2 int
 Here is a script that can establish an OAuth2 cookie.
 To use it you must first go to the Google developer console and generate a cliendId and secret. Follow the instructions at [https://developers.google.com/identity/protocols/OAuth2InstalledApp](https://developers.google.com/identity/protocols/OAuth2InstalledApp)
 
-* set_oauth.sh
+set_oauth.sh
 
 <pre><code>
 #!/bin/sh
@@ -76,7 +76,7 @@ That should set up a private file with your auth credentials. Now you can retrie
 
 ### Retrieving Events
 
-
+getpaco.sh
 <pre><code>
    #/bin/bash
 
