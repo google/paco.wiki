@@ -15,7 +15,7 @@ Here is a script that can establish an OAuth2 cookie.
 
 To use it you must first go to the Google developer console and generate a cliendId and secret. Follow the instructions at https://developers.google.com/identity/protocols/OAuth2InstalledApp
 
-set_oauth.sh
+set_oauth.sh https://github.com/google/paco/blob/develop/Paco-Server/scripts/set_oauth.sh
 
 <pre>
 #!/bin/sh
