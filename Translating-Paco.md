@@ -66,20 +66,12 @@ For more information about how to translate strings for Android and for AngularJ
 ----
 
 
-# Details for Programmers
-
-The loading of the html files and other text resources like `eula` and `index2.html` happens outside of the localization framework in Android and the GWT web app. The code currently asks for the locale explicitly to get the language code, e.g. "en" or "fi" and then looks for the corresponding file, e.g., help.html becomes help_fi.html.  This is not a great system and we should rework it into a shared component or find another way to fit into the platform's respective localization frameworks. 
-
-Right now this is implemented as a generic resource lookup class, [LocaleHelper](http://code.google.com/p/paco/source/browse/Shared/src/com/google/paco/shared/client/LocaleHelper.java?name=develop) that is shared between Android and GWT. There are corresponding subtypes [GWTLocaleHelper](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/GWTLocaleHelper.java?name=develop) and [AndroidLocaleHelper](http://code.google.com/p/paco/source/browse/Paco/src/com/google/android/apps/paco/AndroidLocaleHelper.java?name=develop) that deal with the differences in how each platform gets the language for the locale.
-
-
 ### Android Resource Files
 
 On Android, we have the AndroidLocaleHelper as an abstract, generic class for subtyping to produce the particular type of localized resource you need. It is used in the following places.
 
 - [WelcomeActivity](http://code.google.com/p/paco/source/browse/Paco/src/com/google/android/apps/paco/WelcomeActivity.java?name=develop) - Loads the proper About page html file.
 - [HelpActivity](http://code.google.com/p/paco/source/browse/Paco/src/com/google/android/apps/paco/HelpActivity.java?name=develop)- Loads the proper user's guide html file.
-- [Eula](http://code.google.com/p/paco/source/browse/Paco/src/com/google/android/apps/paco/Eula.java?name=develop) - Loads the End User License Agreement screen on install with the appropriate text file.
 
 **Note** Be sure to add the utf-8 headers and set the encoding of all files to utf-8.
 
