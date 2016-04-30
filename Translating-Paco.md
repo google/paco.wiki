@@ -14,19 +14,21 @@ There are a couple of files that are involved in translation. The systems always
 
 ### Android Strings Files
 
-[strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values/strings.xml) is the main file of strings to be translated. In Android, there is a different [resource folder](https://github.com/google/paco/tree/develop/Paco/res) for each language translation that contains a strings.xml file.
+[strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values/strings.xml) is the main file of strings to be translated. In Android, there is a different [resource folder](https://github.com/google/paco/tree/develop/Paco/res) for each language translation that contains a [strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values/strings.xml) file.
 
-To create a new translation, create a new folder under the [Paco/res](https://github.com/google/paco/tree/develop/Paco/res) directory with the name, values-xx, where xx is the two-letter country code for the language you are translating. Inside create a copy of the strings.xml file with the translations to the new language according to the example below
+To create a new translation, create a new folder under the [Paco/res](https://github.com/google/paco/tree/develop/Paco/res) directory with the name, values-xx, where xx is the two-letter country code for the language you are translating. Inside create a copy of the strings.xml file with the translations to the new language according to the example below.
 
-### Android strings.xml file example translation
+### Android strings.xml example translation
 
-Here is how to provide translations. From the default English [strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values/strings.xml) file in the [values folder](https://github.com/google/paco/tree/develop/Paco/res/values):
+Here is how to provide translations. From the default English [strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values/strings.xml) file in the [values folder](https://github.com/google/paco/tree/develop/Paco/res/values) to the Hindi file, [values-hi/strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values-hi/strings.xml). 
+
+English
 
          <string name="go_to_network_settings" description="Button label">Network Settings</string>
 
-to Hindi, in [values-hi/strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values-hi/strings.xml), becomes
+Hindi
 
-     <string name="go_to_network_settings">नेटवर्क सेटिंग</string>
+         <string name="go_to_network_settings">नेटवर्क सेटिंग</string>
 
 
 (Note, the description can be omitted in the translated file)
