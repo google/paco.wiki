@@ -35,11 +35,13 @@ Hindi
 
 The part between the tags `<string name="key">` and `</string>` is the translated portion which is looked up by the key, "go_to_network_settings".
 
+**Note** Be sure to set the encoding of the file to utf-8 to preserve multi-byte characters. If you are able to type characters in the new strings.xml file properly in the new language the encoding is probably set already.
 
 ### Files that are out of date and should not be translated right now
-- [help_fi.html](http://code.google.com/p/paco/source/browse/Paco/assets/help_fi.html?name=develop) - Android 
+We need to completely update the help guide.
+- [help.html](http://code.google.com/p/paco/source/browse/Paco/assets/help.html?name=develop) - Android 
 User's Guide
-- [welcome_paco_fi.html](http://code.google.com/p/paco/source/browse/Paco/assets/welcome_paco_fi.html?name=develop) - Android Welcome/About page
+- [welcome_paco.html](http://code.google.com/p/paco/source/browse/Paco/assets/welcome_paco.html?name=develop) - Android Welcome/About page
 
 ### Web app (Server) Strings Files
 - AngularJS to be done - [AngularJs doc](https://docs.angularjs.org/guide/i18n)
@@ -62,19 +64,3 @@ For more information about how to translate strings for Android and for AngularJ
 
   *[Android Localization](http://developer.android.com/guide/topics/resources/localization.html)
   *[AngularJS Localization](https://docs.angularjs.org/guide/i18n) 
-
-----
-
-
-### Android Resource Files
-
-On Android, we have the AndroidLocaleHelper as an abstract, generic class for subtyping to produce the particular type of localized resource you need. It is used in the following places.
-
-- [WelcomeActivity](http://code.google.com/p/paco/source/browse/Paco/src/com/google/android/apps/paco/WelcomeActivity.java?name=develop) - Loads the proper About page html file.
-- [HelpActivity](http://code.google.com/p/paco/source/browse/Paco/src/com/google/android/apps/paco/HelpActivity.java?name=develop)- Loads the proper user's guide html file.
-
-**Note** Be sure to add the utf-8 headers and set the encoding of all files to utf-8.
-
-To set file headers for html 4 and html 5, add meta tags to the head section:
-    <meta charset="UTF-8">
-    <meta http-equiv="Content-type" content="text/html;charset=UTF-8">
