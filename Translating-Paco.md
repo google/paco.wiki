@@ -2,50 +2,46 @@ _How to translate Paco to a new language_
 
 # Introduction
 
-We have recently added the necessary support to translate Paco into new languages. 
+We have recently added the necessary support to translate the Paco Android app into new languages. We are still working on translations for the iOS app and the web app. 
 
-We have already translated to Japanese and soon we will support Finnish. If you would like to add a new language please follow these steps and send us your translated files.
+We already have translations for the Android app in Hindi, Bengali, Tamil, Marathi, Kannada, Gujarati, and Greek. If you would like to add a new language for Android please follow these steps and send us your translated files. If you would like to add translation support for iOS or the web app please email us as we would be happy to help you make it happen.
 
-# Details for Translators
+# Android Instructions for Translators
 
-**Note to Translators** - You should be able to read just the details section to learn which files need translating and how to translate them. You can ignore the 'Details for Programmers' section below*
-
-There are several files that are involved in translation. 
-
-They are ordered from the most important to the least important within each part of the system so that you can prioritize your translation efforts. 
-
-The systems always fall back to English if there is no available translation. 
-
-For the purposes of this document, we will assume translation to Finnish in our examples. 
-
-The file names all have a suffix in the name part  that codes to the language code, e.g., index2_fi.html for Finnish or index2_ja.html for Japanese. Note, the one exception is the Android strings.xml file, it is housed in a directory that codes the language, e.g., the Finnish strings.xml is in a folder called, values-fi, and the Japanese is in a folder called values-ja.
+There are a couple of files that are involved in translation. The systems always fall back to English if there is no available translation. 
 
 ### Android Strings Files
 
-- [strings.xml](http://code.google.com/p/paco/source/browse/Paco/res/values-fi/strings.xml?name=develop) - Android key/value pairs of strings used in rendering the app
-- [help_fi.html](http://code.google.com/p/paco/source/browse/Paco/assets/help_fi.html?name=develop) - Android User's Guide
+[strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values/strings.xml) is the main file of strings to be translated. In Android, there is a different [resource folder](https://github.com/google/paco/tree/develop/Paco/res) for each language translation that contains a strings.xml file.
+
+To create a new translation, create a folder with the name, values-xx, where xx is the two-letter country code for the language you are translating to. Inside create a copy of the strings.xml file with the translations to the new language according to the example below
+
+### Android strings.xml file example translation
+
+Here is how to provide translations. From the default English [strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values/strings.xml) file in the [values folder](https://github.com/google/paco/tree/develop/Paco/res/values):
+
+         <string name="go_to_network_settings" description="Button label">Network Settings</string>
+
+to Hindi, in [values-hi/strings.xml](https://github.com/google/paco/blob/develop/Paco/res/values-hi/strings.xml), becomes
+
+     <string name="go_to_network_settings">नेटवर्क सेटिंग</string>
+
+
+(Note, the description can be omitted in the translated file)
+
+The part between the tags `<string name="key">` and `</string>` is the translated portion which is looked up by the key, "go_to_network_settings".
+
+
+### Files that are out of date and should not be translated right now
+- [help_fi.html](http://code.google.com/p/paco/source/browse/Paco/assets/help_fi.html?name=develop) - Android 
+User's Guide
 - [welcome_paco_fi.html](http://code.google.com/p/paco/source/browse/Paco/assets/welcome_paco_fi.html?name=develop) - Android Welcome/About page
-- [eula_fi](http://code.google.com/p/paco/source/browse/Paco/res/raw/eula_fi?name=develop) - The End User license agreement
 
 ### Web app (Server) Strings Files
 - AngularJS to be done - [AngularJs doc](https://docs.angularjs.org/guide/i18n)
-- [index2_fi.html](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/index2_fi.html?name=develop) - The home page on the server when not logged in
 
-### Types of Files
-
-- **Text files** (help_fi.html, welcome_paco_fi.html, eula_fi, index2_fi.html, and helptext_fi.html) can be translated completely.
-
-- **Strings lookup files** These are the Android xml files (strings.xml). String lookup files are set up as key and value pairs where the key stays in English because that is what the programs use to look up the proper language value for a given piece of text in the app.
-
-### String Lookup File Method of Translation
-
-
-**XML File Example** -In the strings.xml file, the format is a little different that the properties files. It is what is called xml. Here is how it works:
-      <string name='welcome'>Welcome</string>
-becomes
-     <string name='welcome'>Tervetuloa</string>
-
-The part between the tags `<string name="key">` and `</string>` is the translated portion which is looked up by the key, "welcome".
+### iOS strings
+TBD
 
 ----
 
@@ -56,7 +52,7 @@ I hope this introduction to translation helps. We are happy to work with you on 
 ----
 
 
-### Third Party Framework Localization Resources
+### Third Party Framework Localization References
 
 For more information about how to translate strings for Android and for AngularJs (our web app framework), please see the following resources. They describe more complex topics like strings with embedded variable values that are produced programmatically and other formatting concerns.
 
@@ -72,31 +68,6 @@ The loading of the html files and other text resources like `eula` and `index2.h
 
 Right now this is implemented as a generic resource lookup class, [LocaleHelper](http://code.google.com/p/paco/source/browse/Shared/src/com/google/paco/shared/client/LocaleHelper.java?name=develop) that is shared between Android and GWT. There are corresponding subtypes [GWTLocaleHelper](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/GWTLocaleHelper.java?name=develop) and [AndroidLocaleHelper](http://code.google.com/p/paco/source/browse/Paco/src/com/google/android/apps/paco/AndroidLocaleHelper.java?name=develop) that deal with the differences in how each platform gets the language for the locale.
 
-### Web app (Server) Resource Files
-
-The GWTLocaleHelper is an abstract, generic class that makes it easy to vary the resources returned based on the locale by subclassing to create a helper with locale support for the explicit resource type you need. For instance, the HomePageLocaleHelper loads the homepage when the user is not logged in
-    class HomePageLocaleHelper extends GWTLocaleHelper<HTML> {
-    
-        protected HTML getEnVersion() {
-          return new HTML(resources.indexHtml().getText());
-        }
-      
-        protected HTML getJaVersion() {
-          return new HTML(resources.indexHtml_ja().getText());
-        }
-        
-        protected HTML getFiVersion() {
-          return new HTML(resources.helpHtml_ja().getText());
-        }
-    
-      };
-
-The places where these resource-loading hacks currently happens are:
-  *[Main](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/Main.java?name=develop) - in the loadLogin method it looks for the proper language file to show on the website when the user is logged out.
-     private void loadLogin() {
-        HTML index2Html = new HomePageLocaleHelper().getLocalizedResource();
-
-  *[HelpPage](http://code.google.com/p/paco/source/browse/Paco-Server/src/com/google/sampling/experiential/client/HelpPage.java?name=develop) - The user's guide loader for the web app.
 
 ### Android Resource Files
 
