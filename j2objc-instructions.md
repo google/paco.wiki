@@ -23,4 +23,48 @@ Ideally, we want to use transpiled classes to keep from having to write Java, Ob
 
 Updated Install Description
 
-Download J2Objc version 1.1 or fetch latest from version  of J2Objc  git and build. Instructions can be found here [j2objc getting started page](http://j2objc.org/docs/Getting-Started.html)
+
+
+
+1) Download J2Objc version 1.1 or fetch latest from version  of J2Objc  git and build. Instructions can be found on the  [j2objc getting started page](http://j2objc.org/docs/Getting-Started.html)
+
+Place  the j2objc at the same level as the poco folder so your directory structure should look as follows
+ 
+|
+ - paco
+|
+ - J2Objc
+
+2) Download Joda jar version 2.9.2. copy the jar file to   paco/shared 
+
+
+3) Download Joda source and transpile to objective-C 
+
+$ mkdir joda
+$ git clone https://github.com/JodaOrg/joda-time
+$ git clone https://github.com/JodaOrg/joda-convert
+$ j2objc -d build -classpath $J2OBJC_DIST/lib/j2objc_guava.jar \
+    -sourcepath joda-time/src/main/java:joda-convert/src/main/java \
+    --build-closure \
+    `find joda-time/src/main/java -name '*.java'`
+
+
+4) copy generated objective-c files to directory: paco/Paco-iOS/J2ObjcLibrary/JodaCompile/JodaCompile/
+by copying the org directory so you preserve the directory structure. 
+
+
+5)  XCode verify the variable J2OBJC_HOME   is correctly sent in the Config.xcconfig file. 
+
+6) clean the paco project
+7) build the paco project. 
+
+build should be successful and you should be able start the simulator. 
+
+
+
+
+ 
+
+
+
+
