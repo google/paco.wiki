@@ -20,3 +20,7 @@ There is one test class now in the PacoTest folder of the iOS project that tests
 Configuring transpiled symbol names: In the Shared folder, there is a j2objc configuration file, called j2objprefixes.properties. Here we define the transpilation customizations. For instance, this sets the class prefix for all Java transpiled classes for the package com.pacoapp.paco to be 'PA'. 
 
 Ideally, we want to use transpiled classes to keep from having to write Java, Objective-C, and Javascript classes for the model and the scheduling algorithms etc.. However, it is an open question if working in code with the transpiled symbols would be cumbersome or if it will be acceptable. We can configure the naming conventions to some degree, as above, and the j2objc team says that they are still working on naming conventions and are open to comments.
+
+Updated Install Description
+
+Download J2Objc version 1.1 or fetch latest from version  of J2Objc  git and build. Instructions can be found here [j2objc getting started page](http://j2objc.org/docs/Getting-Started.html)
