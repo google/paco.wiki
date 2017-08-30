@@ -150,62 +150,66 @@ Optional: Yes. If no limit is specified, It will load all records. If it is a hu
 
 ## <a name="examples">Examples</a>
 ### Custom Responses
-1. Get all participant emails
-<code>
+<br>1. Get first thousand participant emails
+<br><code>
 {"select":["who"], "query": {"criteria": "experiment_id=?  ","values":[6013856]}, "group":"who","limit":"1000,0"}
-</code>
+ </code>
 
-2. Get latest response time
-<code>
+<br>2. Get latest response time
+<br><code>
 {"select":["response_time"], "query": {"criteria": "experiment_id=?  ","values":[6013856]},"order": "response_time desc","limit":"1"}
 </code>
 
-3. Get earliest response time 
-<code>
+<br>3. Get earliest response time 
+<br><code>
 {"select":["response_time"], "query": {"criteria": "experiment_id=?  ","values":[6013856]},"order": "response_time asc","limit":"1"}
 </code>
 
-4. Get joined status and time for all participants
+<br>4. Get joined status and time for all participants
 <code>
 {"select":["who","response_time"], "query": {"criteria": "experiment_id=? and joined=?  ","values":[6013856,1]},"order": "response_time desc"}
 </code>
 
-5. Get all responses for 1 question for all participants
-<code>
+<br>5. Get all responses for 1 question for all participants
+<br><code>
 {"select":["who","answer"], "query": {"criteria": "experiment_id=? and text=?  ","values":[6013856,"inputname"]},"order": "response_time asc","limit":"1000"}
 </code>
 
-6. Get all responses for 1 question group by answer type
-<code>
+<br>6. Get all distinct responses for 1 question along with the number of times that response occurred
+<br><code>
 {"select":["answer", count(*)], "query": {"criteria": "experiment_id=? and text=?  ","values":[6013856,"inputname"]},"group":"answer","limit":"1000"}
 </code>
 
-7. Get all distinct questions
-<code>
+<br>7. Get all distinct questions
+<br><code>
 {"select":["text"], "query": {"criteria": "experiment_id=?","values":[6013856]},"group":"text","limit":"1000"}
 </code>
+<br>(or)
+<br><code>
+{"select":["distinct text"], "query": {"criteria": "experiment_id=?","values":[6013856]},"limit":"1000"}
+</code>
 
-8. Get all probable answers for all question for a user
-<code>
+<br>8. Get all probable answers for all question for all users
+<br><code>
 {"select":["text", "answer"], "query": {"criteria": "experiment_id=?","values":[6013856]},"group":"text,answer","limit":"1000"}
 </code>
 
-9. Get number of responses where the answer is <answer> on a particular date
-<code>
+<br>9. Get number of responses where the answer is on or after a particular date and time
+<br><code>
 {"select":["count(*)","answer"], "query": {"criteria": "experiment_id=? and text=? and answer=? and response_time>?","values":[6013856,"inputname","tt","2017/03/29 06:42:44"]},"group":"text","limit":"1000"}
 </code>
 
-10. Get number of total events so far
-<code>
+<br>10. Get number of total events so far
+<br><code>
 {"select":["count(*)"], "query": {"criteria": "experiment_id=?","values":[6013856]},"limit":"1000"}
 </code>
 
-11. Get number of total outputs so far
-<code>
+<br>11. Get total number of outputs so far
+<br><code>
 {"select":["count(*)"], "query": {"criteria": "experiment_id=?","values":[6013856]},"order":"answer","limit":"1000"}
 </code>
 
-12. Get the users who have responded today
-<code>
+<br>12. Get the users who have responded today
+<br><code>
 {"select":["who, count(*)"], "query": {"criteria": "experiment_id=? and response_time>?","values":[6013856,"2017/08/24 06:42:44"]},"group":"who","limit":"1000"}
 </code>
