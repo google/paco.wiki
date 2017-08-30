@@ -130,16 +130,16 @@ Optional: Yes. If no limit is specified, It will load all records. If it is a hu
 <table>
 <th>Description</th><th>key word</th><th>Data Type</th>
 <tr><td>The unique id we store for each of the events </td><td>id</td><td>number</td></tr>
-<tr><td>The unique id to differentiate each of the different experiments run with PACO  </td><td>experiment_id</td><td>number</td></tr>
+<tr><td>The unique id used to collect this data</td><td>experiment_id</td><td>number</td></tr>
 <tr><td>participant email (anonymized) </td><td>who</td><td>string</td></tr>
-<tr><td>The date and time when the event reaches the paco application  </td><td>when</td><td>string</td></tr>
-<tr><td>Mode in which we receive the data </td><td>app_id</td><td>string</td></tr>
-<tr><td>Version of the paco app  </td><td>paco_version</td><td>string</td></tr>
+<tr><td>The date and time when the event reaches the paco server (in UTC zone)</td><td>when</td><td>string</td></tr>
+<tr><td>Client used to record the data</td><td>app_id</td><td>string</td></tr>
+<tr><td>Version of the paco client app</td><td>paco_version</td><td>string</td></tr>
 <tr><td>Name of the experiment </td><td>experiment_name</td><td>string</td></tr>
 <tr><td>Name of the experiment group </td><td>group_name</td><td>string</td></tr>
-<tr><td>The date and time when the client responded </td><td>response_time</td><td>string</td></tr>
-<tr><td>The version of the experiment that has been used to generate an event </td><td>experiment_version</td><td>string</td></tr>
-<tr><td>The timezone of the client (This can vary depending upon the default values set at various levels) </td><td>client_timezone</td><td>string</td></tr>
+<tr><td>The date and time when the client recorded this data</td><td>response_time</td><td>string</td></tr>
+<tr><td>The version of the experiment that has been used to record this event </td><td>experiment_version</td><td>string</td></tr>
+<tr><td>The timezone of the client used to record this data (Responses from the web form may be inaccurate) </td><td>client_timezone</td><td>string</td></tr>
 <tr><td>joined status of a participant in the experiment </td><td>joined</td><td>number</td></tr>
 <tr><td>Variable name in the experiment</td><td>text</td><td>string</td></tr>
 <tr><td>The answer from participant</td><td>answer</td><td>string</td></tr>
