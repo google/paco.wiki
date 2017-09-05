@@ -1,4 +1,23 @@
-Criteria Query has 6 parts
+Data Query tool is a simple JSON based filtering tool to help retrieve data that has been collected using PACO for an experiment. JSON is the only format that is supported with this tool. The various features that the tool supports are 
+* Filter - The filtering conditions can be configured based on research needs. 
+* Order - The order in which the records that are retrieved in each request should be ordered. 
+* Limit - To specify how many records we want to retrieve in each request. In case the data set is considerable large, this feature also supports pagination. 
+* Group - To group data based on certain variables, and retrieve some aggregate numbers for that group. Eg: count of people who answered for a variable/question 'Name'. Here count is the aggregate number and the grouping of data is based on whether the participant has answered the question 'Name' or not. 
+<br>
+Each of the above mentioned features are bundled in a single JSON request as in the sample below
+<br>
+<code>
+{
+"select":["who", "count(*)"], 
+"query": 
+    {
+     "criteria": "experiment_id=?  and response_time>? and answer=?)",
+     "values":[5533328,"2017/03/29 06:42:44","Paco"]
+    },
+"order":"who desc",
+"limit":"1000,0"}
+</code>
+<br>
 The 6 parts mimic the fundamental blocks of SQL construct (Select, where clause, order, group, limit).
 1. <a href="#part1" title="part1" target="#part1">Select</a>
 2. <a href="#part2" title="part2" target="#part2">Query -> Criteria </a>
@@ -147,69 +166,119 @@ Optional: Yes. If no limit is specified, It will load all records. If it is a hu
 </table>
 
 <br>
-
 ## <a name="examples">Examples</a>
 ### Custom Responses
-<br>1. Get first thousand participant emails
-<br><code>
+<table>
+<tr>
+<th>SNo</th>
+<th>Example Scenario</th>
+<th>Request</th>
+<th>Response</th>
+</tr>
+<tr>
+<td>1</td>
+<td>Get first thousand participant emails</td>
+<td><code>
 {"select":["who"], "query": {"criteria": "experiment_id=?  ","values":[6013856]}, "group":"who","limit":"1000,0"}
  </code>
-
-<br>2. Get latest response time
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>2 </td>
+<td> Get latest response time</td>
+<td><code>
 {"select":["response_time"], "query": {"criteria": "experiment_id=?  ","values":[6013856]},"order": "response_time desc","limit":"1"}
-</code>
-
-<br>3. Get earliest response time 
-<br><code>
+</code></td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>3 </td>
+<td>  Get earliest response time 
+</td><td><code>
 {"select":["response_time"], "query": {"criteria": "experiment_id=?  ","values":[6013856]},"order": "response_time asc","limit":"1"}
-</code>
-
-<br>4. Get joined status and time for all participants
-<code>
+</code></td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>4 </td>
+<td>  Get joined status and time for all participants</td>
+<td><code>
 {"select":["who","response_time"], "query": {"criteria": "experiment_id=? and joined=?  ","values":[6013856,1]},"order": "response_time desc"}
 </code>
-
-<br>5. Get all responses for 1 question for all participants
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>5 </td>
+<td> Get all responses for 1 question for all participants</td>
+<td><code>
 {"select":["who","answer"], "query": {"criteria": "experiment_id=? and text=?  ","values":[6013856,"inputname"]},"order": "response_time asc","limit":"1000"}
 </code>
-
-<br>6. Get all distinct responses for 1 question along with the number of times that response occurred
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>6 </td>
+<td>  Get all distinct responses for 1 question along with the number of times that response occurred</td>
+<td><code>
 {"select":["answer", count(*)], "query": {"criteria": "experiment_id=? and text=?  ","values":[6013856,"inputname"]},"group":"answer","limit":"1000"}
 </code>
-
-<br>7. Get all distinct questions
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>7 </td>
+<td>  Get all distinct questions</td>
+<td><code>
 {"select":["text"], "query": {"criteria": "experiment_id=?","values":[6013856]},"group":"text","limit":"1000"}
 </code>
 <br>(or)
 <br><code>
 {"select":["distinct text"], "query": {"criteria": "experiment_id=?","values":[6013856]},"limit":"1000"}
 </code>
-
-<br>8. Get all probable answers for all question for all users
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>8 </td>
+<td>  Get all probable answers for all question for all users</td>
+<td><code>
 {"select":["text", "answer"], "query": {"criteria": "experiment_id=?","values":[6013856]},"group":"text,answer","limit":"1000"}
 </code>
-
-<br>9. Get number of responses where the answer is on or after a particular date and time
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>9 </td>
+<td>  Get number of responses where the answer is on or after a particular date and time</td>
+<td><code>
 {"select":["count(*)","answer"], "query": {"criteria": "experiment_id=? and text=? and answer=? and response_time>?","values":[6013856,"inputname","tt","2017/03/29 06:42:44"]},"group":"text","limit":"1000"}
 </code>
-
-<br>10. Get number of total events so far
-<br><code>
+</td><td>resp1</td></tr>
+<tr><td>
+10 </td><td>  Get number of total events so far
+</td><td><code>
 {"select":["count(*)"], "query": {"criteria": "experiment_id=?","values":[6013856]},"limit":"1000"}
 </code>
-
-<br>11. Get total number of outputs so far
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>11 </td>
+<td>  Get total number of outputs so far</td>
+<td><code>
 {"select":["count(*)"], "query": {"criteria": "experiment_id=?","values":[6013856]},"order":"answer","limit":"1000"}
 </code>
-
-<br>12. Get the users who have responded today
-<br><code>
+</td>
+<td>resp1</td>
+</tr>
+<tr>
+<td>12</td>
+<td>  Get the users who have responded today</td>
+<td><code>
 {"select":["who, count(*)"], "query": {"criteria": "experiment_id=? and response_time>?","values":[6013856,"2017/08/24 06:42:44"]},"group":"who","limit":"1000"}
 </code>
+</td>
+<td>resp1</td>
+</tr>
