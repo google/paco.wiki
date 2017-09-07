@@ -35,7 +35,7 @@ This is composed of the following 6 components. Except for the Query->Criteria a
 
 
 ## Response JSON:
-The response JSON can be of two kinds namely <a href="#pacoEventJsonFormat" title="pacoEventJsonFormat" target="#pacoEventJsonFormat">Paco Event JsonFormat </a> and <a href="#explicitProjectionJsonFormat" title="explicitProjectionJsonFormat" target="#explicitProjectionJsonFormat">Explicit Projection JSON Format </a>. The Data Query tool looks at the value for the <a href="#part6" title="part6" target="#part6">Select</a> component of the request JSON to determine the kind of response format. If the value of 'Select' component is '*', then the Data Query tool sends all the events in the PacoEvent JSON Format. If the value of 'Select' component is anything else other than '*', then the Data Query tool sends all the events in the Explicit Projection JSON Format.
+The response JSON can be of two kinds namely <a href="#pacoEventJsonFormat" title="pacoEventJsonFormat" target="#pacoEventJsonFormat">Paco Event JsonFormat </a> and <a href="#explicitProjectionJsonFormat" title="explicitProjectionJsonFormat" target="#explicitProjectionJsonFormat">Explicit Projection JSON Format </a>. The Data Query tool looks at the value for the <a href="#part6" title="part6" target="#part6">Select</a> component of the request JSON to determine the kind of response format. If the value of 'Select' component is '*', then the Data Query tool sends all the events in the PacoEvent JSON Format. If the value of 'Select' component is anything else, then the Data Query tool sends all the events in the Explicit Projection JSON Format.
 
 ### <a name="projectionFormats">Response Formats</a>
 #### <a name="pacoEventJsonFormat">Paco Event JSON Format</a>: This format gives most of the information that has been captured for each event.
@@ -128,9 +128,9 @@ Let us continue with the very minimal example and try to filter the data with re
 Make sure, the steps in <a href="#part1" title="part1" target="#part1">Query -> Criteria </a> is performed before you proceed with <a href="#part2" title="part2" target="#part2">Query -> Values </a>.
 The value for each of the ? in Query->Criteria, is specified in this part Query->Values. <br>
 1. Identify the Data Type of the keyword with '?' specified in Query->Criteria.
-In this example the data type of the keyword experiment_id is <code> number </code>
+In this example the data type of the keyword experiment_id is <code> number </code><br>
 2. If it is a number we should specify it without double quotes. If it is a string, we should specify the value with double quotes. Date format should be in the format "2017/03/29 06:42:44" and with double quotes as well.
-Since the data type for experiment_id is number, now we have <code>123</code>
+Since the data type for experiment_id is number, now we have <code>123</code><br>
 3. Add it to the <a href="#skeletonRequest" title="skeletonRequest" target="#skeletonRequest">skeletonRequest</a>
 So, now the request skeleton JSON looks like this
 
@@ -172,9 +172,9 @@ Other Examples: <br>
 Let us try to filter the data with respect to one particular experiment, whose unique id is 123 and then order it by each participants response time, earliest first<br>
 To determine how to represent the filtering conditions refer to <a href="#part1" title="part1" target="#part1">Query -> Criteria </a> and <a href="#part2" title="part2" target="#part2">Query -> Values </a>
 1. Identify the key word associated with ordering, which is the participants response time by referring to <a href="#cols" title="cols" target="#cols">Data Format</a>
-Since we need response time of each participant, keyword we need would be <code>response_time</code>
+Since we need response time of each participant, keyword we need would be <code>response_time</code><br>
 2. Identify if we need to order it in ascending or the descending order. If it is ascending, we add 'asc' next to keyword and if it is descending, we add 'desc' next to keyword.<br>
-Here since we need earliest first, we need to add <code>response_time asc</code>
+Here since we need earliest first, we need to add <code>response_time asc</code><br>
 3. Add it to the <a href="#skeletonRequest" title="skeletonRequest" target="#skeletonRequest">skeletonRequest</a>
 So, now the request skeleton JSON looks like this
 
@@ -205,9 +205,9 @@ Other examples: <br>
 Let us try to get all distinct responses for a variable 'question1' along with the number of times that response occurred<br>
 To determine how to represent the filtering conditions refer to <a href="#part1" title="part1" target="#part1">Query -> Criteria </a> and <a href="#part2" title="part2" target="#part2">Query -> Values </a><br>
 1. Identify the key words associated with grouping by referring to <a href="#cols" title="cols" target="#cols">Data Format</a>
-Since we need to group by people who have the same answers for a specific question, keywords we need would be <code>answer</code>
+Since we need to group by people who have the same answers for a specific question, keywords we need would be <code>answer</code><br>
 2. Identify aggregate function
-Here since we need count of all people who have answered same value for a specific question, the aggregate function we need is  <code>count(*)</code>
+Here since we need count of all people who have answered same value for a specific question, the aggregate function we need is  <code>count(*)</code><br>
 3. Add it to the <a href="#skeletonRequest" title="skeletonRequest" target="#skeletonRequest">skeletonRequest</a>
 So, now the request skeleton JSON looks like this
 
@@ -224,18 +224,17 @@ So, now the request skeleton JSON looks like this
 "select":["answer", count(*)] 
 }
 ```
-Optional: Yes. <br>
 Default: No.<br>
+Optional: Yes. <br>
 Other Examples: <br>
 * <code> "group":"experiment_id, who" </code>-> Group by the experiment id, and within each experiment group by the possible participant emails/who.
 
-<br>
 ## <a name="part5">Limit</a>
 <br>
 Let us try to filter the data with respect to one particular experiment, whose unique id is 123 and retrieve 100 records at a time<br>
 To determine how to represent the filtering conditions refer to <a href="#part1" title="part1" target="#part1">Query -> Criteria </a> and <a href="#part2" title="part2" target="#part2">Query -> Values </a><br>
 1. Identify the number of records needed in each request. 
-Here, we need 100. we need to add <code>100</code>
+Here, we need 100. we need to add <code>100</code><br>
 2. Add it to the <a href="#skeletonRequest" title="skeletonRequest" target="#skeletonRequest">skeletonRequest</a>
 So, now the request skeleton JSON looks like this
 
@@ -273,7 +272,7 @@ Since we need email and response time of each participant, keyword we need in Se
    If specific columns,
    Here we need only participant email and response time, so the values we need to add for select are <code>"who","response_time"</code> 
    If we need all data, value we need to add for select is <code> * </code>
-4. Add it to the <a href="#skeletonRequest" title="skeletonRequest" target="#skeletonRequest">skeletonRequest</a>
+3. Add it to the <a href="#skeletonRequest" title="skeletonRequest" target="#skeletonRequest">skeletonRequest</a>
 So, now the request skeleton JSON looks like this
 
 ```javascript
