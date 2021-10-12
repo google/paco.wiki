@@ -10,7 +10,7 @@ Enabling Developer Options on your Android device gives you a few more advanced 
 # Step 2: Capture a Bug Report
 
 1. Reproduce the issue that you’re seeing. For example, complete the steps that cause Paco to crash.
-1. After reproducing the issue, go into the main Settings app and select Developer Options.
+1. After reproducing the issue, go into the main Settings app and select Developer Options. (On some devices you may find it in Settings > System > Advanced > Developer Options).
 1. Tap Take bug report (you may need to toggle the “On" switch at the top first). After a few minutes you will receive a prompt to email the bug report. Please send it to bob@pacoapp.com.
 
 Note: If the Take bug report option is disabled, please try enabling the USB Debugging option in Developer Options and try again.
