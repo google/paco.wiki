@@ -1,3 +1,5 @@
+(Note: this page was adapted from the [Pocket bug report page](https://help.getpocket.com/article/1073-retrieving-a-pocket-crash-log-on-android))
+
 # Step 1: Enable Developer Options
 Enabling Developer Options on your Android device gives you a few more advanced settings. Other than making these additional settings visible, it will not make any changes to your device. Here’s how to enable them: 
 
